@@ -623,16 +623,345 @@ table.mb-tb{width:100%;table-layout:fixed;border-collapse:collapse;overflow:visi
   .mc-info{padding:6px 11px 8px;border-top:1px solid #E7EDF3}
   .mc-det{padding:8px 11px;border-top:1px solid #E7EDF3}
 }
+/* ===== D1215-01 手機圓角暖色（圖 T1、T3 到 T8）：只在手機寬度生效；匯出時 body 加 x1 整層關掉＝PDF 與截圖照舊；電腦版不動 ===== */
+.t1-grab,.navadd,.t1only,.t1-av{display:none}
+.mb-sh-hd .t1-tile{display:none}
+.mb-free{color:#64748b}
+body.x1 .t1-noexp{display:none!important}
+@media(max-width:700px){
+  body:not(.x1){--blue:#D85A30;--blueL:#FBE7DE;--ok:#1F8A5B;--red:#C9361C;--ink:#2A2420;--mut:#7A6F66;--line:#EFE7DD;--bg:#EEEAE4;--nav:92px;--t1sh:0 1px 1px rgba(90,60,30,.04),0 4px 10px rgba(90,60,30,.06),0 14px 28px rgba(90,60,30,.06);background:#EEEAE4;color:#2A2420}
+  body:not(.x1) .t1-grab{display:block;width:44px;height:5px;border-radius:3px;background:#E2D8CC;margin:0 auto 12px}
+  body:not(.x1) .t1only{display:inline-flex}
+  body:not(.x1) .appbar{background:#EEEAE4;color:#2A2420;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;column-gap:8px;row-gap:2px;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 8px}
+  body:not(.x1) .appbar .t{grid-column:1;grid-row:1;text-align:left;font-size:21px;font-weight:800;letter-spacing:.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  body:not(.x1) .appbar .sub{display:contents}
+  body:not(.x1) .appbar #who{grid-column:1;grid-row:2;font-size:12px;color:#A79C90;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  body:not(.x1) .appbar #syncTag{grid-column:2/4;grid-row:2;justify-self:end;font-size:12px!important;color:#A79C90}
+  body:not(.x1) .appbar #ddLang{grid-column:2;grid-row:1}
+  body:not(.x1) .appbar #ddTop{grid-column:3;grid-row:1}
+  body:not(.x1) .appbar .sub .dd-t,body:not(.x1) #ddTop .dd-t{background:#FFFDFA;color:#2A2420;border:1px solid #EFE7DD;border-radius:999px;min-height:36px;padding:0 13px;font-size:13.5px;font-weight:600;box-shadow:var(--t1sh)}
+  body:not(.x1) .appbar .sub .dd-menu button,body:not(.x1) .appbar .sub .dd-menu .btn{background:#FFFDFA;color:#2A2420;border:1px solid #E2D8CC;border-radius:999px}
+  body:not(.x1) .appbar .sub .dd-menu .btn.primary{background:#D85A30;color:#fff;border-color:#D85A30}
+  body:not(.x1) .appbar .sub .dd-menu .btn.danger{color:#C9361C;border-color:#F3C9BD;background:#FFF6F2}
+  body:not(.x1) .mb-dot{background:#C9361C}
+  body:not(.x1) .wrap{padding:6px 14px 14px}
+  body:not(.x1) .btn{border:1px solid #E2D8CC;background:#FFFDFA;border-radius:999px;color:#2A2420;font-weight:600}
+  body:not(.x1) .btn:active{background:#F3ECE3}
+  body:not(.x1) .btn.primary{background:#D85A30;border-color:#D85A30;color:#fff}
+  body:not(.x1) .btn.primary:active{background:#C24E28}
+  body:not(.x1) .btn.green{background:#FBE7DE;border-color:#FBE7DE;color:#A2401C}
+  body:not(.x1) .btn.danger{color:#C9361C;border-color:#F3C9BD;background:#FFF6F2}
+  body:not(.x1) input,body:not(.x1) select,body:not(.x1) textarea{border:1px solid #E2D8CC;border-radius:12px;background:#FFFDFA;color:#2A2420}
+  body:not(.x1) input[type=checkbox]{-webkit-appearance:none;appearance:none;width:22px;height:22px;border:1.5px solid #D9CDBF;border-radius:7px;background:#FFFDFA center/15px no-repeat;padding:0;flex:none;vertical-align:middle;cursor:pointer}
+  body:not(.x1) input[type=checkbox]:checked{background-color:#D85A30;border-color:#D85A30;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+  body:not(.x1) input[type=checkbox]:disabled{opacity:.5}
+  body:not(.x1) .muted{color:#7A6F66}
+  body:not(.x1) .seg{background:#F3ECE3;border-radius:999px;padding:4px}
+  body:not(.x1) .seg button{border-radius:999px;color:#7A6F66;font-weight:600}
+  body:not(.x1) .seg button.on{background:#FFFDFA;color:#A2401C;box-shadow:0 1px 3px rgba(90,60,30,.16)}
+  body:not(.x1) .seg.big,body:not(.x1) .fs-seg{background:#F3ECE3;border-radius:999px}
+  body:not(.x1) .seg.big button,body:not(.x1) .fs-seg button{border-radius:999px}
+  body:not(.x1) .seg.big button.on,body:not(.x1) .fs-seg button.on{background:#D85A30;color:#fff;box-shadow:none}
+  body:not(.x1) #shMode{background:#F3ECE3;border:0;padding:4px;border-radius:999px}
+  body:not(.x1) #shMode button{border-left:0;border-radius:999px;color:#7A6F66}
+  body:not(.x1) #shMode button.on{background:#D85A30;color:#fff}
+  body:not(.x1) .tglb{border:1px solid #E2D8CC;border-radius:999px;background:#FFFDFA;color:#7A6F66}
+  body:not(.x1) .tglb.on,body:not(.x1) .tglb.amber.on,body:not(.x1) .tglb.rose.on{background:#FBE7DE;border-color:#FBE7DE;color:#A2401C}
+  body:not(.x1) .pillb{border-radius:999px;box-shadow:none}
+  body:not(.x1) .pillb.blue{background:#D85A30}
+  body:not(.x1) .pillb.red{background:#C9361C}
+  body:not(.x1) .note{border-radius:16px;border:0;background:#FDF1DC;color:#8A5A10}
+  body:not(.x1) #roBanner,body:not(.x1) #dispHealth,body:not(.x1) #fbPendBar,body:not(.x1) #fwdBanner{border-radius:16px!important;border:0!important}
+  body:not(.x1) #fwdBanner{background:#FDF1DC!important;color:#8A5A10!important}
+  body:not(.x1) .dd-t{border:1px solid #E2D8CC;border-radius:999px;color:#2A2420;background:#FFFDFA;font-weight:600}
+  body:not(.x1) .dd-menu{border:1px solid #EFE7DD;border-radius:18px;box-shadow:0 10px 30px rgba(90,60,30,.18);background:#FFFDFA;padding:14px}
+  body:not(.x1) .dd-gl{color:#A79C90}
+  body:not(.x1) .pill{border:1px solid #EFE7DD;background:#FFFDFA;border-radius:999px;color:#7A6F66}
+  body:not(.x1) .pill.on{background:#D85A30;border-color:#D85A30;color:#fff}
+  body:not(.x1) #ctrlRows .row{flex-wrap:nowrap;margin-bottom:12px!important}
+  body:not(.x1) #dayPills{flex:1;width:auto;min-width:0;height:auto;gap:8px!important}
+  body:not(.x1) #dayPills .pill{border-radius:16px;padding:8px 2px;min-height:54px;height:auto;box-shadow:var(--t1sh);font-size:14.5px;font-weight:700}
+  body:not(.x1) #dayPills .pill small{font-size:12px;font-weight:500;opacity:1}
+  body:not(.x1) #vmSeg{display:none}
+  body:not(.x1) #ctrlRows .spacer{display:none}
+  body:not(.x1) #ddMore{display:flex;flex:none;height:auto;align-self:stretch}
+  body:not(.x1) #ddMore>.dd-t{width:48px;height:auto;align-self:stretch;min-height:54px;border-radius:16px;font-size:0;padding:0;justify-content:center;gap:0;border-color:#EFE7DD;box-shadow:var(--t1sh)}
+  body:not(.x1) #ddMore>.dd-t svg{width:22px;height:22px}
+  body:not(.x1) #pairTog2 .ck{border:1.5px solid #D9CDBF;border-radius:5px;color:#fff}
+  body:not(.x1) #pairTog2.on .ck{background:#D85A30;border-color:#D85A30}
+  body:not(.x1) .mb-board{gap:16px}
+  body:not(.x1) .mb-col{background:transparent;border:0;padding:0}
+  body:not(.x1) .t1-hero{display:block;border-bottom:0;background:linear-gradient(135deg,#2E9E6E,#1F7A52);border-radius:22px;padding:16px 16px 14px;color:#fff;box-shadow:var(--t1sh);font-size:15px}
+  body:not(.x1) .t1-hero-d{font-size:24px;font-weight:800;line-height:1.2}
+  body:not(.x1) .t1-hero-t{font-size:14px;opacity:.92;margin-top:3px}
+  body:not(.x1) .t1-hero-in{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;background:#FFFDFA;border-radius:16px;color:#2A2420;padding:12px 6px}
+  body:not(.x1) .t1-kpi{text-align:center;min-width:0}
+  body:not(.x1) .t1-kpi+.t1-kpi{box-shadow:-1px 0 0 #EFE7DD}
+  body:not(.x1) .t1-kpi small{display:block;font-size:12.5px;color:#7A6F66}
+  body:not(.x1) .t1-kpi b{font-size:26px;line-height:1.25}
+  body:not(.x1) .t1-kpi b i{font-style:normal;font-size:13px;font-weight:600;margin-left:3px;color:#7A6F66}
+  body:not(.x1) .t1-kpi.bad b{color:#C9361C}
+  body:not(.x1) .t1-hero-w{margin-top:10px;font-size:13px;font-weight:700;background:rgba(255,255,255,.18);border-radius:10px;padding:6px 10px}
+  body:not(.x1) .t1-sec{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 2px 8px}
+  body:not(.x1) .t1-sec b{font-size:17px}
+  body:not(.x1) .t1-sec .seg button{min-height:32px;padding:5px 14px;font-size:14px}
+  body:not(.x1) .mb-list{background:#FFFDFA;border-radius:20px;box-shadow:var(--t1sh);overflow:hidden}
+  body:not(.x1) .mb-job{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:12px;align-items:start;padding:13px 12px 13px 14px;border-bottom:1px solid #EFE7DD}
+  body:not(.x1) .mb-job:last-child{border-bottom:0}
+  body:not(.x1) .mb-job:active{background:#F9F4EE}
+  body:not(.x1) .mb-job.done{background:#FAF7F2}
+  body:not(.x1) .mb-job.done .mb-j2{color:#A79C90}
+  body:not(.x1) .t1-tile{width:52px;height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;font-weight:700;line-height:1.2;color:#5A4A3E;background:#E2EDFA;overflow-wrap:anywhere;white-space:normal;flex:none}
+  body:not(.x1) .t1-tile.s-am{background:#FAEEDA}
+  body:not(.x1) .t1-tile.s-pm{background:#E3F1DA}
+  body:not(.x1) .t1-tile.s-cus{background:#ECE6FA;font-size:11.5px}
+  body:not(.x1) .t1-tile.s-done{background:#EFECE5;color:#A79C90}
+  body:not(.x1) .mb-jb{min-width:0}
+  body:not(.x1) .mb-j1{gap:6px}
+  body:not(.x1) .mb-j1 svg{color:#C9BDAF}
+  body:not(.x1) .mb-unit{font-size:16.5px}
+  body:not(.x1) .mb-st{color:#7A6F66;font-size:13.5px}
+  body:not(.x1) .mb-st.bad{color:#C9361C}
+  body:not(.x1) .mb-st.ok{color:#A79C90}
+  body:not(.x1) .mb-j3{color:#7A6F66}
+  body:not(.x1) .mb-j4{color:#C9361C}
+  body:not(.x1) .mb-empty{color:#A79C90;padding:26px 12px}
+  body:not(.x1) .mb-add{border-radius:16px;background:#FBE7DE;border-color:#FBE7DE;color:#A2401C;width:100%;margin:12px 0 0}
+  body:not(.x1) .mb-board:not(.mb-pair) .mb-add{display:none}
+  body:not(.x1) .mb-hint{color:#7A6F66;margin:12px 4px 0}
+  body:not(.x1) .mb-red{color:#C9361C}
+  body:not(.x1) .mb-amb{color:#8A5A10}
+  body:not(.x1) .mb-okt,body:not(.x1) .mb-free{color:#1F8A5B}
+  body:not(.x1) .mb-mut{color:#7A6F66}
+  body:not(.x1) .staging{border:0;border-radius:20px;background:#FFFDFA;box-shadow:var(--t1sh)}
+  body:not(.x1) .stg-hd{background:#FDF1DC;border-bottom:0;padding:11px 14px;border-radius:20px}
+  body:not(.x1) #stgTitle{color:#2A2420!important;font-size:15.5px!important}
+  body:not(.x1) .stg-bd{padding:12px 14px}
+  body:not(.x1) .stg-shd{background:#F3ECE3;color:#2A2420;border-top:0;border-radius:12px;margin-top:8px}
+  body:not(.x1) .stg-mrow{border-top:1px solid #EFE7DD}
+  body:not(.x1) .stg-mrow.late{background:#FFF6F2}
+  body:not(.x1) .stg{border:1px solid #EFE7DD;border-radius:14px}
+  body:not(.x1) .bp,body:not(.x1) .rchip{border-radius:999px}
+  body:not(.x1) .bp{border-color:#E2D8CC;color:#7A6F66}
+  body:not(.x1) .bp.on{background:#D85A30;border-color:#D85A30;color:#fff}
+  body:not(.x1) .modal{background:#FFFDFA;border-radius:26px 26px 0 0;color:#2A2420}
+  body:not(.x1) #loginMask{background:#2A2420}
+  body:not(.x1) #loginMask .modal{border-radius:24px}
+  body:not(.x1) #loginMask img{border-radius:16px!important}
+  body:not(.x1) .mb-sh-hd{border-bottom:0;align-items:center;margin-bottom:8px;padding-bottom:0}
+  body:not(.x1) .mb-sh-t b{font-size:20px}
+  body:not(.x1) .mb-sub{color:#7A6F66}
+  body:not(.x1) .mb-sh-hd .t1-tile{width:48px;height:48px}
+  body:not(.x1) .mb-tag{border-radius:999px;padding:2px 10px;background:#F3ECE3;color:#7A6F66}
+  body:not(.x1) .mb-tag.ok{background:#E1F2E8;color:#1F8A5B}
+  body:not(.x1) .mb-tag.amber{background:#FDF1DC;color:#8A5A10}
+  body:not(.x1) .mb-tag.plain{background:#F3ECE3}
+  body:not(.x1) .mb-lbl{color:#A79C90}
+  body:not(.x1) .mb-strike{color:#A79C90}
+  body:not(.x1) .t1-box{background:#fff;border:1px solid #EFE7DD;border-radius:18px;padding:2px 14px;margin-top:4px}
+  body:not(.x1) .t1-box .mb-tb td{padding:10px 4px}
+  body:not(.x1) .t1-box .mb-tb tr:last-child td{border-bottom:0}
+  body:not(.x1) .t1-pc{display:flex;align-items:center;gap:10px;min-width:0}
+  body:not(.x1) .t1-av{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex:none;color:#5A4A3E;background:#FBE6DC}
+  body:not(.x1) .t1-av::before{content:attr(data-ch)}
+  body:not(.x1) .t1-av.c1{background:#E2EDFA}
+  body:not(.x1) .t1-av.c2{background:#ECE6FA}
+  body:not(.x1) .t1-av.c3{background:#DDF3F1}
+  body:not(.x1) .t1-av.c4{background:#FAEEDA}
+  body:not(.x1) .t1-av.c5{background:#FBE4EE}
+  body:not(.x1) .mb-tb td,body:not(.x1) .mb-tb th{border-bottom:1px solid #EFE7DD}
+  body:not(.x1) .mb-tb th{color:#A79C90}
+  body:not(.x1) .mb-acts .btn{min-height:52px;border-radius:16px;font-size:16.5px;font-weight:700}
+  body:not(.x1) .mb-acts2 .btn{background:#F3ECE3;border-color:#F3ECE3}
+  body:not(.x1) .mb-acts2 .mb-del{background:#FFF1EC;border-color:#FFF1EC}
+  body:not(.x1) .mb-del{color:#C9361C!important}
+  body:not(.x1) .mb-big{border-radius:18px;border:1px solid #EFE7DD;background:#fff;min-height:68px}
+  body:not(.x1) .mb-cnt{color:#7A6F66}
+  body:not(.x1) .mb-src{border-radius:14px;background:#FDF1DC;border-color:#F3DDB0;color:#8A5A10}
+  body:not(.x1) .mb-grps .btn{background:#FBE7DE;border-color:#FBE7DE;color:#A2401C}
+  body:not(.x1) .mb-bar,body:not(.x1) .ei-bar{background:#FFFDFA;border-top:1px solid #EFE7DD}
+  body:not(.x1) .mb-bar .btn,body:not(.x1) .ei-bar .btn{border-radius:16px;min-height:50px}
+  body:not(.x1) .ei-bar .btn.primary{min-width:128px}
+  body:not(.x1) .ei-hd{align-items:center}
+  body:not(.x1) .ei-hd h3{font-size:16.5px;text-align:center}
+  body:not(.x1) #ddEi .dd-t{width:40px;height:40px;min-height:40px;border-radius:50%;padding:0;justify-content:center}
+  body:not(.x1) .ei-c1,body:not(.x1) .ei-c2,body:not(.x1) .ei-c3,body:not(.x1) .ei-c4{background:#fff;border:1px solid #EFE7DD;border-radius:20px;padding:14px 14px 4px;margin-bottom:12px}
+  body:not(.x1) .fld>label:not(.ck-inline){font-size:13px;color:#7A6F66}
+  body:not(.x1) .fld input,body:not(.x1) .fld select{height:46px}
+  body:not(.x1) .ei-slot{background:#F3ECE3;border-radius:999px;padding:4px;gap:0}
+  body:not(.x1) .ei-slot button{border:0;background:transparent;border-radius:999px;color:#7A6F66;height:38px}
+  body:not(.x1) .ei-slot button.on{background:#D85A30;border-color:#D85A30;color:#fff}
+  body:not(.x1) .gapply{background:#FBE7DE;color:#A2401C;border-radius:999px}
+  body:not(.x1) .ei-pick{border-top:0}
+  body:not(.x1) .ei-pick .pick-row{border-bottom:1px solid #EFE7DD}
+  body:not(.x1) .ei-pick .pick-row:last-child{border-bottom:0}
+  body:not(.x1) .pick-row{border-bottom:1px solid #EFE7DD}
+  body:not(.x1) .fld .ei-pl,body:not(.x1) .fld .ei-lead,body:not(.x1) .ck-inline,body:not(.x1) .ei-done{color:#2A2420}
+  body:not(.x1) .ei-step .btn{width:38px;height:38px;min-height:38px;border-radius:50%;background:#F3ECE3;border-color:#F3ECE3}
+  body:not(.x1) .fld .ei-step .mq{border:0;background:transparent;width:46px;font-weight:700;height:38px}
+  body:not(.x1) .badge{border-radius:999px;background:#FBE7DE;color:#A2401C}
+  body:not(.x1) .bsec{border:0;border-radius:20px;background:#FFFDFA;box-shadow:var(--t1sh);margin-bottom:14px}
+  body:not(.x1) .bsec-hd{background:transparent;border-bottom:1px solid #EFE7DD;color:#2A2420;font-size:15.5px;padding:12px 14px}
+  body:not(.x1) .bsec-hd .bsec-r{color:#7A6F66}
+  body:not(.x1) .brow{border-top:1px solid #EFE7DD;padding:12px 14px}
+  body:not(.x1) .brow.tap:active{background:#F9F4EE}
+  body:not(.x1) .bchip{border-radius:999px;border:0;background:#F3ECE3;color:#7A6F66;padding:2px 9px}
+  body:not(.x1) .bchip.green{background:#E1F2E8;color:#1F8A5B}
+  body:not(.x1) .bchip.red{background:#FBE0DA;color:#C9361C}
+  body:not(.x1) .bchip.grey{background:#F1EEE8;color:#A79C90}
+  body:not(.x1) .bchip.amber{background:#FDF1DC;color:#8A5A10}
+  body:not(.x1) .bchip.purple{background:#ECE6FA;color:#6D3BA6}
+  body:not(.x1) #pane-sheet #sheetHost>.bsec{border-radius:0;background:transparent;box-shadow:none}
+  body:not(.x1) #pane-sheet #sheetHost>.bsec>.bsec-hd{border-bottom:0;padding:4px 2px 12px;font-size:18px}
+  body:not(.x1) .bk-ok{background:#E1F2E8;border:0;border-radius:14px;margin-bottom:10px;color:#1F8A5B;padding:9px 14px}
+  body:not(.x1) .bk-bad{background:#FDF1DC;border:0;border-radius:16px;color:#C9361C;padding:12px 14px;margin-bottom:10px}
+  body:not(.x1) .bk-err{background:#FDF1DC;border:0;border-radius:14px;color:#8A5A10;padding:9px 14px;margin-bottom:10px}
+  body:not(.x1) .sh-srch{border:0;padding:0 0 12px}
+  body:not(.x1) .sh-srch input{border-radius:999px;height:46px;padding:0 18px;box-shadow:var(--t1sh);border-color:#EFE7DD}
+  body:not(.x1) .sh-shit{background:#FBE7DE;color:#A2401C;border-radius:12px;margin-bottom:8px}
+  body:not(.x1) .t1-wk{background:#FFFDFA;border-radius:20px;box-shadow:var(--t1sh);overflow:hidden;margin-bottom:12px}
+  body:not(.x1) .wkrow{border-top:0;padding:13px 14px}
+  body:not(.x1) .wkrow.cur{background:transparent}
+  body:not(.x1) .shd-hdr{background:transparent;border-top:1px solid #EFE7DD;color:#A79C90;padding:7px 14px}
+  body:not(.x1) .dayrow{background:transparent!important;border-top:1px solid #EFE7DD}
+  body:not(.x1) .dayrow.shd-row{padding:11px 14px}
+  body:not(.x1) .dayrow:active{background:#F9F4EE!important}
+  body:not(.x1) .shd-n{color:#7A6F66}
+  body:not(.x1) .shd-s{color:#7A6F66}
+  body:not(.x1) .shd-s.shd-no{color:#C9361C}
+  body:not(.x1) .shd-c{color:#C9BDAF}
+  body:not(.x1) .shd-sub{color:#A79C90}
+  body:not(.x1) .sh-mbar .t{color:#2A2420}
+  body:not(.x1) .sh-sec{border-top:1px solid #EFE7DD}
+  body:not(.x1) .sh-bhd{background:#F3ECE3;color:#2A2420}
+  body:not(.x1) .sh-card{border-top:1px solid #EFE7DD}
+  body:not(.x1) .sh-card.done{background:#FAF7F2}
+  body:not(.x1) .sh-ix{border-radius:50%;background:#D85A30}
+  body:not(.x1) .sh-card.done .sh-ix{background:#C9BDAF}
+  body:not(.x1) .sh-memrow2{background:#F9F4EE;border-top:1px solid #EFE7DD}
+  body:not(.x1) .seal-bar{background:#2A2420;border-radius:16px}
+  body:not(.x1) .seal-diff{background:#FDF1DC;border:0;border-radius:12px;margin-top:6px}
+  body:not(.x1) .seal-sw{border:0;background:#F3ECE3;border-radius:999px;padding:4px}
+  body:not(.x1) .seal-sw>button{border-left:0;border-radius:999px;color:#7A6F66}
+  body:not(.x1) .seal-sw>button.on{background:#2A2420;color:#fff}
+  body:not(.x1) .dif-row{border-top:1px solid #EFE7DD}
+  body:not(.x1) .certwarn{background:#FBE0DA;border:0;border-radius:12px;color:#C9361C}
+  body:not(.x1) .chip{border-radius:999px;background:#F3ECE3;color:#2A2420}
+  body:not(.x1) .chip.lead{background:#FDF1DC;color:#8A5A10}
+  body:not(.x1) .chip.mac{background:#DDF3F1;color:#155e75}
+  body:not(.x1) .chip.over{background:#FBE0DA;color:#C9361C}
+  body:not(.x1) .chip.wsafe{background:#FBE0DA!important;color:#C9361C!important;border:0}
+  body:not(.x1) .chip.wsoon{background:#FDF1DC!important;color:#8A5A10!important;border:0}
+  body:not(.x1) .mg{border:0;background:transparent;gap:6px}
+  body:not(.x1) .mg>*{border:0;border-radius:999px;background:#F3ECE3;color:#2A2420;min-height:32px}
+  body:not(.x1) .mg>.dg{color:#C9361C;background:#FFF1EC}
+  body:not(.x1) .mg>.mgn{background:transparent}
+  body:not(.x1) .mg>*:active{background:#E9DFD3}
+  body:not(.x1) .groups{border:0!important;border-radius:20px;background:#FFFDFA;box-shadow:var(--t1sh);padding:14px}
+  body:not(.x1) .gcard{background:#F9F4EE;border:0;border-radius:14px}
+  body:not(.x1) .grow .gn{color:#2A2420}
+  body:not(.x1) .grow .gcnt{border:0;border-radius:999px;background:#F3ECE3;color:#7A6F66}
+  body:not(.x1) .grow .gmore{border:1px dashed #D9CDBF;border-radius:999px;color:#7A6F66}
+  body:not(.x1) .gdrop{border-radius:14px;border-color:#D9CDBF;background:#F9F4EE}
+  body:not(.x1) .gchip{border-radius:999px;background:#FBE7DE;border:0;color:#A2401C}
+  body:not(.x1) .gbadge{border-radius:999px;background:#F3ECE3;color:#7A6F66}
+  body:not(.x1) #pplBar.pp-bar>.btn{border-radius:999px}
+  body:not(.x1) #pplBar.pp-bar>.pp-q,body:not(.x1) .pp-q{border-radius:50%}
+  body:not(.x1) .pp-sub{color:#7A6F66}
+  body:not(.x1) .psec{border:0;background:transparent}
+  body:not(.x1) .psec-hd{border-bottom:0;background:transparent!important;color:#2A2420!important;font-size:16px;padding:8px 2px}
+  body:not(.x1) .psec-hd .psec-r{color:#7A6F66}
+  body:not(.x1) .psplit{gap:14px}
+  body:not(.x1) .psplit>.phalf{background:#FFFDFA;border-radius:20px;box-shadow:var(--t1sh);padding:12px 12px 6px;border:0}
+  body:not(.x1) .psplit>.phalf+.phalf{border-top:0}
+  body:not(.x1) .phalf-hd,body:not(.x1) .phalf.mig .phalf-hd{border-bottom:0;color:#2A2420;font-size:15.5px;margin-bottom:4px}
+  body:not(.x1) .phalf-hd .phalf-r{color:#7A6F66}
+  body:not(.x1) .pp-hdr{background:transparent;border:0;border-bottom:1px solid #EFE7DD;color:#A79C90}
+  body:not(.x1) .phalf>.grid-people>.pcard.pp-card{border:0;border-bottom:1px solid #EFE7DD;margin:0;background:transparent}
+  body:not(.x1) .phalf>.grid-people>.pcard.pp-card:last-child{border-bottom:0}
+  body:not(.x1) .pp-row:active{background:#F9F4EE}
+  body:not(.x1) .pp-fm{background:#FDF1DC;color:#8A5A10;border-radius:999px;padding:1px 7px}
+  body:not(.x1) .pp-m,body:not(.x1) .pp-i,body:not(.x1) .pp-v{color:#7A6F66}
+  body:not(.x1) .pp-d.over,body:not(.x1) .pp-i.over{color:#C9361C}
+  body:not(.x1) .pp-d.soon{color:#8A5A10}
+  body:not(.x1) .pp-card .pexp{background:#F9F4EE;border-radius:14px;border-top:0;margin:0 0 10px}
+  body:not(.x1) .pp-photo{border-radius:14px;border-color:#EFE7DD}
+  body:not(.x1) .pcard{border-color:#EFE7DD}
+  body:not(.x1) .pcard .thumb{border-radius:12px;border-color:#D9CDBF;background:#F9F4EE}
+  body:not(.x1) .pexp{border-top:1px solid #EFE7DD}
+  body:not(.x1) .pcard .toggle{border-radius:50%}
+  body:not(.x1) #machineGrid{gap:14px!important}
+  body:not(.x1) .psec-bd>.grid-people>.pcard.mb-mc{border:0;border-radius:20px;background:#FFFDFA;box-shadow:var(--t1sh)!important;margin:0;padding:0 0 6px}
+  body:not(.x1) .psec-bd>.grid-people.pcards-edit{background:#FFFDFA;border-radius:20px;box-shadow:var(--t1sh)}
+  body:not(.x1) .mc-hd{background:transparent;padding:14px 8px 8px 14px;align-items:center;gap:11px;border-radius:20px 20px 0 0}
+  body:not(.x1) .mc-hd::before{content:"";width:42px;height:42px;border-radius:13px;flex:none;background:#FAEEDA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A5A10' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 7a3 3 0 1 0-4 4l-6 6 2 2 6-6a3 3 0 0 0 4-4l-2 2-2-2 2-2z'/%3E%3C/svg%3E") center/22px no-repeat}
+  body:not(.x1) .mb-mc.over .mc-hd{background:#FFF6F2}
+  body:not(.x1) .mc-more{color:#7A6F66;border-radius:50%}
+  body:not(.x1) .mc-q{border-bottom:0;padding:6px 14px 10px}
+  body:not(.x1) .mc-q .mg>*{width:38px;min-width:38px;height:38px;min-height:38px;border-radius:50%;padding:0}
+  body:not(.x1) .mc-q .mg>.mgn{width:auto;min-width:40px;border-radius:0}
+  body:not(.x1) .mc-tb{background:transparent}
+  body:not(.x1) .mc-tb td,body:not(.x1) .mc-tb th{border:0;border-top:1px solid #EFE7DD}
+  body:not(.x1) .mc-tb th{background:transparent;color:#A79C90}
+  body:not(.x1) .mc-tb td:first-child,body:not(.x1) .mc-tb th:first-child{padding-left:14px}
+  body:not(.x1) .mc-tb tr.over td{background:transparent;color:#C9361C}
+  body:not(.x1) .mc-info,body:not(.x1) .mc-det{border-top:1px solid #EFE7DD;padding-left:14px;padding-right:14px}
+  body:not(.x1) .mday{border-radius:10px;background:#F9F4EE}
+  body:not(.x1) .mday.on{background:#FBE7DE}
+  body:not(.x1) .mday.over{background:#FBE0DA}
+  body:not(.x1) .dayhdr,body:not(.x1) .dayhdr.d1,body:not(.x1) .dayhdr.d2{background:linear-gradient(135deg,#2E9E6E,#1F7A52);border-radius:18px}
+  body:not(.x1) .dayhdr .btn{border-radius:999px}
+  body:not(.x1) .prow{border:0;border-radius:18px;background:#FFFDFA;box-shadow:var(--t1sh)!important}
+  body:not(.x1) .pitem{background:#F9F4EE;border:0;border-radius:12px}
+  body:not(.x1) .slotpill{border-radius:999px}
+  body:not(.x1) .slotpill.am{background:#FAEEDA;color:#8A5A10}
+  body:not(.x1) .slotpill.pm{background:#E3F1DA;color:#3B6D11}
+  body:not(.x1) .slotpill.full{background:#E2EDFA;color:#26476b}
+  body:not(.x1) .slotpill.cus{background:#ECE6FA;color:#5B3FA6}
+  body:not(.x1) .avat{background:#FBE6DC;color:#A2401C}
+  body:not(.x1) .unassigned{background:#FDF1DC;border:0;border-radius:18px}
+  body:not(.x1) .dnum,body:not(.x1) .samebadge,body:not(.x1) .srcbadge,body:not(.x1) .slot,body:not(.x1) .cross{border-radius:999px}
+  body:not(.x1) .dnum{border:0;background:#F3ECE3;color:#7A6F66}
+  body:not(.x1) .pchip{border-radius:999px;border-color:#E2D8CC}
+  body:not(.x1) .people-strip{border:0;border-radius:16px;background:#F9F4EE}
+  body:not(.x1) .errbox{border:0;border-radius:16px;background:#FBE0DA}
+  body:not(.x1) .errbox .errdet{border:0;border-radius:10px}
+  body:not(.x1) .dl-pre{border-radius:12px;border-color:#EFE7DD;background:#F9F4EE}
+  body:not(.x1) .cost-r{border-top:1px solid #EFE7DD}
+  body:not(.x1) .cost-r .amt{color:#2A2420}
+  body:not(.x1) .cost-bar{background:#F3ECE3;border-radius:3px}
+  body:not(.x1) .cost-bar>i{background:#D85A30;border-radius:3px}
+  body:not(.x1) .fwd-row{border-top:1px solid #EFE7DD}
+  body:not(.x1) .sfty{border:0;border-radius:14px;background:#FDF1DC}
+  body:not(.x1) .ptag{border-radius:999px;border-color:#E2D8CC}
+  body:not(.x1) .ptag.on{background:#FBE7DE;border-color:#FBE7DE;color:#A2401C}
+  body:not(.x1) .toast{background:#2A2420;border:0;border-radius:999px;padding:11px 18px}
+  body:not(.x1) .bottomnav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));height:66px;padding-bottom:0;border-radius:26px;border:1px solid #EFE7DD;background:#FFFDFA;box-shadow:0 8px 24px rgba(90,60,30,.16);align-items:center}
+  body:not(.x1) .navitem{color:#A79C90;font-size:12px;gap:2px;height:100%}
+  body:not(.x1) .navitem.on{color:#D85A30;font-weight:700}
+  body:not(.x1) .navadd{display:flex;flex:none;width:72px;flex-direction:column;align-items:center;justify-content:flex-start;cursor:pointer;align-self:flex-start;margin-top:-24px;font-size:11.5px;color:#A2401C;font-weight:700;gap:2px}
+  body:not(.x1) .navadd i{width:54px;height:54px;border-radius:50%;background:#D85A30;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(216,90,48,.42);border:4px solid #EEEAE4}
+  body:not(.x1) .navadd:active i{background:#C24E28}
+  body:not(.x1) .navadd svg{width:26px;height:26px}
+  body:not(.x1) .wkrow .row>b{color:#2A2420!important}
+  body:not(.x1) .shd-d>b{color:#2A2420!important}
+  body:not(.x1) .bchip.seal{background:#2A2420!important;border-color:#2A2420!important}
+  body:not(.x1) .sh-shit b,body:not(.x1) .sh-shit{color:#A2401C}
+  body:not(.x1) .t1-sec.t1-p{margin-top:0}
+  body:not(.x1) .t1-box .mb-tb col:nth-child(1){width:46%!important}
+  body:not(.x1) .t1-box .mb-tb col:nth-child(2){width:30%!important}
+  body:not(.x1) .t1-box .mb-tb col:nth-child(3){width:24%!important}
+}
 </style>
 </head>
 <body>
 <div class="appbar">
   <div class="t" id="appTitle">點工派遣</div>
-  <div class="sub"><span id="who"></span><span id="syncTag" style="font-size:13.5px"></span><span class="dd" id="ddLang"><button class="dd-t" onclick="_ddTog(this,event)" title="切換顯示語言 / Ganti bahasa"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:3px"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg><span id="langBtnTxt">中文</span> ▾</button><div class="dd-menu" id="langMenu"></div></span><span class="hdOnly" onclick="dispForceResync()" style="cursor:pointer;font-size:13.5px;opacity:.9" title="強制重抓雲端資料：清掉這台的離線快取後重新整理。畫面和別人對不上時用（不會刪雲端、不會登出）"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:3px"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>重抓</span><span class="hdOnly" onclick="window.open('https://nasajetta-create.github.io/G95/manual/','_blank')" style="cursor:pointer;font-size:12px;opacity:.9" title="開啟使用說明書（與 G95 共用；點工派遣章節撰寫中）"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-2.5"/></svg> 說明</span><button id="logoutBtn" class="hdOnly" style="display:none">登出</button><span class="hdOnly" id="verTag">D1214-01</span><span class="dd mbOnly" id="ddTop"><button class="dd-t" onclick="_ddTog(this,event)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg> 更多 ▾<span id="mbBkDot" class="mb-dot" style="display:none" title="本週還沒備份"></span></button><div class="dd-menu">
+  <div class="sub"><span id="who"></span><span id="syncTag" style="font-size:13.5px"></span><span class="dd" id="ddLang"><button class="dd-t" onclick="_ddTog(this,event)" title="切換顯示語言 / Ganti bahasa"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:3px"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg><span id="langBtnTxt">中文</span> ▾</button><div class="dd-menu" id="langMenu"></div></span><span class="hdOnly" onclick="dispForceResync()" style="cursor:pointer;font-size:13.5px;opacity:.9" title="強制重抓雲端資料：清掉這台的離線快取後重新整理。畫面和別人對不上時用（不會刪雲端、不會登出）"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:3px"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>重抓</span><span class="hdOnly" onclick="window.open('https://nasajetta-create.github.io/G95/manual/','_blank')" style="cursor:pointer;font-size:12px;opacity:.9" title="開啟使用說明書（與 G95 共用；點工派遣章節撰寫中）"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-2.5"/></svg> 說明</span><button id="logoutBtn" class="hdOnly" style="display:none">登出</button><span class="hdOnly" id="verTag">D1215-01</span><span class="dd mbOnly" id="ddTop"><button class="dd-t" onclick="_ddTog(this,event)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg> 更多 ▾<span id="mbBkDot" class="mb-dot" style="display:none" title="本週還沒備份"></span></button><div class="dd-menu">
     <div class="dd-grp" id="mbBkHint" style="display:none"><div class="dd-gl" style="color:#B3261E">本週還沒備份，按下面的「一鍵備份」</div><div class="dd-gr"><button class="btn sm" onclick="var _b=document.getElementById('bkLater');if(_b)_b.click();" style="width:100%;justify-content:flex-start">稍後再說</button></div></div>
     <div class="dd-grp"><div class="dd-gl">同步 / 備份</div><div class="dd-gr"><button class="btn sm" onclick="dispForceResync()" style="width:100%;justify-content:flex-start"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg> 重抓雲端資料</button><button class="btn sm" id="bkNow2" style="width:100%;justify-content:flex-start"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg> 一鍵備份</button></div></div>
     <div class="dd-grp"><div class="dd-gl">其他</div><div class="dd-gr"><button class="btn sm" onclick="window.open('https://nasajetta-create.github.io/G95/manual/','_blank')" style="width:100%;justify-content:flex-start"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-2.5"/></svg> 使用說明書</button><button class="btn sm danger" id="logoutBtn2" style="display:none;width:100%;justify-content:flex-start">登出</button></div></div>
-    <div class="dd-gl" style="margin:0" id="verTag2">版本 D1214-01</div>
+    <div class="dd-gl" style="margin:0" id="verTag2">版本 D1215-01</div>
   </div></span></div>
 </div>
 
@@ -718,6 +1047,7 @@ table.mb-tb{width:100%;table-layout:fixed;border-collapse:collapse;overflow:visi
 <nav class="bottomnav">
   <div class="navitem on" data-tab="board"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 4v16"/></svg>分配區</div>
   <div class="navitem" data-tab="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>工單</div>
+  <div class="navadd" id="navAdd" role="button" tabindex="0" aria-label="新增工作"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></i><span>新增工作</span></div>
   <div class="navitem" data-tab="people"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.2"/><path d="M16 15c3 0 5 2 5 5"/></svg>人員</div>
   <div class="navitem" data-tab="machine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 7a3 3 0 1 0-4 4l-6 6 2 2 6-6a3 3 0 0 0 4-4l-2 2-2-2 2-2z"/></svg>機具</div>
 </nav>
@@ -779,7 +1109,7 @@ if (window._fbReadyCb) window._fbReadyCb();
 
 <script>
 "use strict";
-var CODE_VERSION=48; // D1214-01 版面改版（手機簡潔版）：分配區改成一筆一列＋摘要列，點一筆開面板（指派人員、標記完成、編輯內容、設為跨兩天、刪除、來源）；指派人員改勾選面板（整組勾、今天狀況、已選與還缺即時算）；新增工作一顆鈕（從 G95 帶入或手動新增），待帶入清單手機預設收起；編輯表單時段四顆鈕、人員清單不捲動、機具加減鈕、底部固定完成取消儲存、刪除收進右上選單；工單日期列改表格式一天一列；人員頁手機一人一列（姓名、小組、公司工種、證照圖示、勞安到期）、說明收進問號；機具頁手機名稱整行、總台數加減、三天用量表格；備份提醒手機改成「更多」上的紅點；截圖與 PDF 匯出照舊用完整卡片；桌機版面不變；資料結構與同步層沒動。 ／ D0918-01 待辦 0x（同步層·單獨一版）：[真bug] 空快取首載（新裝置／無痕／重抓後）G95 的 meta 訂閱常比 dispatch 自己的 managers 集合快照先到，`_g95Subscribe` 看本機 DS.managers 是空的就把 14 位 g95_ 管理人當新人 push→save→flush 寫 14 份文件（頂列「待上傳 14 筆」就是它）；內容與雲端相同所以沒壞資料，但若雲端那份被人改過電話／備註／停用 m.off，新裝置一開就用空白蓋回去（_mt 較新者贏）。修法＝加閘門 `_g95MgrReady`（managers 集合拿到伺服器快照、或快取非空的快照才設；空快取的 fromCache 空快照不算）＋ `_g95MgrPending`（meta 先到只暫存名單、不 push 不 save）＋ `_g95MgrSnapArrived()` 快照到了再 `_g95MgrMerge()` 對帳補人＝雲端已有的同名一律不寫，真的新名字照樣補。行為不變：停用 m.off 保留、手動新增同名不重複。煙測 smoke_dispatch_g95mgr.js（舊版紅 D0902-02、新版綠）。 ／ D0902-02 線上手機實測（390px iframe·innerWidth 384）抓到：第二列「並排看兩天＋依工作/依人員＋更多」加上 `.spacer` 多吃一個 gap＝347px > 343px ⇒「更多」被擠到第三列（容器 Playwright 390 沒抓到＝差 6px）。修法＝≤700 隱藏 #ctrlRows .spacer＋#pairTog 內距 11→8、字 15→14。桌機不變。 ／ D0902-01 使用者截圖三件（示意圖 派工日切換_示意圖_20260902 圖2 方案B ⑥⑦⑧＋圖4 ⑫）：[真bug]⑫頂列「中文 ▾」下拉字看不見＝`.appbar .sub button{color:#fff;background:rgba(255,255,255,.18)}` 連下拉裡的 .btn 一起吃到（線上實測 color 白／底白 18%）⇒ 補 `.appbar .sub .dd-menu .btn` 回一般按鈕外觀。⑥⑦⑧派工日改**單選**＝DS.selDay(0/1/2)＋DS.selPair「並排看兩天」開關（舊的三顆可同時亮兩顆＝一般人看不懂在做什麼）；`_setSel()` 同步寫回 DS.selDays ⇒ selOffs/capScope/帶入鈕/工單「去改這天」零改動；migrate 由舊 selDays 推出 selDay/selPair；並排規則：今天/明天＝＋隔天、後天＝明天＋後天。膠囊字面改「今天／明天／後天 ＋ 日期」（_dayRel 走 _UI 翻譯，補 5 個字典詞）＋左側標籤「派工日」。桌機：派工日＋並排開關＋依工作/依人員＋更多併成一列（第二列拿掉）；手機（≤700）膠囊仍獨佔一行等寬（兩行字：今天／日期）、第二行 並排開關＋依工作/依人員＋更多。[順帶查證] 開新分頁首載會把 14 位 G95 同步管理人重寫上雲端（空快取時 G95 meta 先到就當新人補進去）＝內容相同無壞資料，但若雲端有人改過電話會被蓋空 ⇒ 列待辦、本版不動。 ／ D0827-04 [真bug] **`.no-print` 在 dispatch 從來沒有 CSS 定義**（`@media print` 也沒有）——4 個元素掛著它：既有的 `fbPendBar`／`fwdBanner`，與 D0827-01 新加的安全提醒空狀態與「改」按鈕。**後果＝安全提醒設定好之後，那顆「改」按鈕會被 PDF／截圖拍進紙本**（工單匯出走 `#sheetPaper.sh-export`）。修法＝補兩行 CSS：`@media print{.no-print{display:none!important}}` 與 `#sheetPaper.sh-export .no-print{display:none!important}`。[重要] 這是 V0819-07「寫了白名單／開關卻沒有任何元素用它＝等於沒有這個機制」的**反面同型病**：元素有、機制沒有。以後掛任何 class 之前，當場 grep 一次那個 class 在 CSS 裡有沒有定義。 ／ D0827-03 線上真資料「看畫面」才抓到的兩件（覆蓋率數字漂亮不代表畫面對）：[真bug] **日期的斜線被當成分隔符**——「8/27室內及馬桶巡視清理」在畫面上被切成「8、27」，因為切段正規表示式把 `/` 列為分隔字元。修法＝翻譯前先把 `數字/數字` 的斜線換成私有區字元 \uE000（非中文 ⇒ 走原樣保留分支），組裝完再由 `_unPH()` 還原成 `/`；快取 key 仍用原字串。[補詞] 截圖上肉眼可見的孤字與未收錄：清除（「打除清除」只剩一個『除』掛在那）／接待區／動線／施工／冷熱水／支援／塞／轉，共 8 詞。[線上實測] D0827-02 在 dispatch 線上真實 276 筆工單上「整條全翻出」＝**83%**（比離線估的 75.7% 高，因為整句片語命中沒算進離線估算）。 ／ D0827-02 詞庫補強（**線上 preview 真資料實測後才發現的落差**）：D0827-01 的基底詞庫是拿 G95 缺失內容（17,976 筆）建的，估「整條全翻出 70.2%」；上 preview 用 **dispatch 線上真實 276 筆工單**跑，實際只有 **47.5%** ⇒ **點工的工作內容跟 G95 缺失用語根本是兩套**：抹縫類（客浴地磚抹縫／陽台二丁掛抹縫…）詞庫本來就涵蓋，但**清潔／巡視／點工特有用語整批沒收**（未收錄 TOP：掃 63／順延 33／巡視 31／驗屋 28／一樓大應 27／備水 27／廁所 27／拖鞋放置 27／棟 25／往下 19／店鋪／配合／生鏽／紙膠帶殘膠）。本版補 **44 詞＋8 條整句片語**（分兩輪：第一輪 30 詞後線上真資料回測 47.5%→75.7%，第二輪再補 14 個零星詞）（清掃／巡視／驗屋／順延／大廳／備水／廁所／拖鞋／放置／店鋪／打除／保護／分料／防颱／生鏽／紙膠帶／殘膠…）。[重要] **這正是「動到判定一定要上 preview 拿真資料跑」的實例——假資料與別的系統的資料都測不出來。**[順帶發現] 真資料有兩個錯字：「一樓**大應**」（＝大廳·27 筆）與「**臥是一**木門框」（＝臥室一·3 筆），兩個都先收進詞庫讓它翻得出來，但建議使用者改資料。 ／ D0827-01 外籍移工自動翻譯（示意圖 v1 ①~⑩⑭~⑰＋A①·使用者「依你建議去做」定案；B＝QR 公開頁本版不做，留下一版）：①頂列語言鈕（中文/印尼/越南/泰/英·只記在這台裝置 localStorage disp_lang·不上雲端 ⇒ 你用中文、移工用印尼文互不干擾）②③畫面固定文字字典 _UI（表頭/時段/狀態·查不到就回原文＝新字串不翻也不會壞）④⑤⑥⑦派工單雙語＝中文在上、外語小一號在下（同一格·不多開欄位·紙本寬度不變）；表格式/依人員/未指派三處＋手機卡片＋分配區派工卡；翻不出來的詞照印中文＋橘色虛線標「未收錄」（禁止猜測鐵律，絕不亂猜）；PDF/截圖/列印沿用既有那套＝印出來就是雙語紙本。⑧⑨⑩人員新增 p.lang「母語」（人員編輯表格＋人員 modal 兩處共用 _langSelHTML 單一出處）；依人員模式 _grpLang(members)＝**整組同一個非中文母語才切**，混合組退回畫面語言（否則同一張紙會出現兩種語言）；沒填＝跟著畫面語言走。走既有 SYNC_TYPES.people ⇒ 零同步改動。⑭⑮⑯⑰工地用語對照表 lexModal()：基底 _LEX_BASE **248 詞**＝從 defects_FULL_backup_20260720（17,976 筆真實缺失內容）抓詞頻建成，實測**中文字元覆蓋率 89.0%、整條全翻出 70.2%**（泰文 72 條未填＝顯示未收錄，不亂填）；雲端 dispatch/lexicon 單一文件（terms 校正/新增＋miss 未收錄清單）＝全員共用、可現場校正，走既有 dispatch/** 萬用字元規則 ⇒ **零 Firestore 規則改動**。[重要] 未收錄計數走 _lexScanMiss() 掃近 30 天工單重算，**不是靠畫面重繪累加**（累加會隨重繪爆量＝假數字）。[效能] _lexIdx() 首字索引＝每個位置只比對同首字的少數幾個詞，不是每字掃 248 詞；_trC 譯文快取上限 4000 筆。[零迴歸] _uiLang==='zh'（預設）時 _bi/_th 直接回 esc(原文)＝行為與 D0824-01 完全相同。A①派工單頂端雙語安全提醒 DS.safety（走 _metaPush 上 site doc＋onSnapshot 回填＝全公司同一份）。[誠實說明] 翻譯是**逐詞對照、不是通順句子**——移工看得懂「哪個房間、什麼東西、要做什麼」，詞庫 modal 已明寫建議請現場移工看過一輪。 ／ D0824-01 純名單版：LOGIN_ALLOW 10→7（移除 54jasonju/cchaling/jasonchao209·使用者 0824 指示·同步 G95 V0824-01＋Firestore 規則 10→7；雲端 company.editors 欄位不存在＝寫死名單即全部）。無 UI／邏輯改動。 ／ D0817-01 純名單版：LOGIN_ALLOW 恢復 huchingmingian（9→10 人·使用者 0817 指示·Firestore 規則同步 9→10）。無 UI／邏輯改動。 // D0816-01 純名單版：LOGIN_ALLOW 移除 huchingmingian（10→9 人·Firestore 規則已同日先行發布 10→9）。無 UI／邏輯改動。 // D0726-01 人員批次編輯改善（示意圖 v8·78~84 全做·選 A）＝解決使用者「好多方塊·有密集恐懼」：⑦⑧輸入框只留一條底線（.uin，focus 才變藍加粗）⑦⑨有值深/沒值淡（.uin.empty 虛線＋placeholder「—」）⑧⓪四個勾選框改成點一下切換的徽章 .ptag（移工/領班/勞保/健保，亮=有·灰=無，比小勾選框好按）⑧①隔列淡底色斑馬紋＋整列 hover ⑧②勞安到期直接上色（過期紅/30天內黃）⑧③「身分/保險」四欄併一組（表頭合併·左側分隔線，欄位 12→9）⑧④新增未填完的列淡黃底＋姓名欄金色底線。[版號] 一律用台北時間取日期（容器是 UTC，晚上會差一天 ⇒ D0725-02~09 其實都該是 D0726）。 // D0725-09 控件尺寸規格化＋修「需證照」真 bug：[真bug] `.fld input,.fld select,.fld textarea{width:100%}` 連 checkbox 也撐成滿寬 ⇒ 新增機具「需證照」文字被擠成兩行（D0725-08 我改錯方向、又沒看截圖驗證＝使用者「看來你都沒有檢查」）。修法＝`.fld input[type=checkbox]{width:20px!important;flex:none}`＋拿掉獨立外框改 `.ck-inline`（使用者：不要獨立方塊）。**新增控件尺寸規格 :root{--h-form:40px;--h-ctl:40px;--h-mini:26px;--h-tog:32px}**＋`.eqrow`（同一列並排控件一律等高·box-sizing:border-box·min-height:0）＝修分配區「篩選▾／排序」左右高度不一（使用者：我很在意這個·請列入規定）；人員卡展開鈕 `.pcard .toggle` 改 32×32 正方形（原本太小）。 // D0725-08 示意圖 v7（66~77 全做＋圖9 選 A）桌機版面：⑥⑥⑥⑦工單日期清單改「週→天」（_wkStart/_shWeekOpen，本週預設展開、其他週收合；週列彙總 幾天/幾件/幾人出工/完成/未封單N天）⑥⑧⑥⑨⑦⓪常用小組＝.grow grid（組名固定 170px→**人員名稱上下對齊**）、成員接在組名後不換第二列（超過 6 人顯示 +N＋title 全名）、人數徽章/成員徽章/編輯刪按鈕**統一 26px 同高**（使用者批註「要一樣大」）、整段可收合**預設收起**（localStorage disp_grpOpen）⑦①⑦②⑦③管理人改「停用」＝m.off（停用者不進派工 datalist、不列入計數、收到「已停用」段預設收合、可啟用）＋來源徽章 G95 同步/手動新增＋段落說明「刪了下次同步會回來、離職請用停用」＋刪除 confirm 也警告；**原因＝_g95Subscribe 收到 meta.managers 只比對同名就自動新增，刪掉必回來**⑦⑤新增機具「需證照」勾選框與文字同一行左對齊·高度齊平（原本勾選框置中在上、文字在下）⑦⑥人員批次編輯桌機改橫式表格 _pplEditTable（一人一列·格子直接改·勞安到期底色紅黃），手機維持直式卡（.ptbl-wrap/.pcards-edit 以 700px 切換）⑦⑦領班一律排最前＝新增 _byForeman()，工單表格式/依人員/PDF/分配區派工卡四處共用。圖9 A：工單開放「完成」勾選（其他欄位仍唯讀）＝表格與卡片都加 .shDoneCk、勾了一併觸發 _syncFeedback 回報 G95；**看封單快照時不給勾**（_canTick=!_viewSeal&&!_readonly）、**匯出/列印隱藏該欄**（#sheetPaper.sh-export .shDone{display:none}）＝紙本不受影響。 // D0725-07 G95 回寫（dispatch 端）：[重要] 回寫鏈路 V0701-46 早就存在（dispatch 勾完成→寫 dispatch/G95/feedback/{refId}→G95 頁首「派工回報 N」→確認完成→pwoMarkDone 正常銷項＋刪回報），SITE 預設 G95 與 G95 端寫死路徑一致、setupDispatchFeedback 也有呼叫；實際等於沒作用的三個洞：①_syncFeedback 只在 it._live 才回報，而 _live 是「帶入當下候選是否 ready」，冷開機時為 false → 那筆永遠不回報（本版改 _canReport＝_live 或 _isRealRef(refId) 現在對得到 G95 候選/列）②勾完成後零回饋（本版 toast 明說已回報/找不到對應/手動無#號）③送出後看不到狀態（本版 _fbSubscribe 訂閱 dispatch/{SITE}/feedback → 派工卡「已回報·等 G95 確認」徽章＋分配區頂部 renderFbPendBar 提示總數與去哪按）。今日完成清單同步標出 已回報N件/找不到對應N件/無#號N件。 // D0725-06 示意圖 v5（53~58，使用者選 C 統一單價）＝點工成本統計：DS.rate{local,mig} 只有兩個數字·不存任何個人薪資（無薪資隱私問題）、隨 _metaPush 上 site doc 並由 onSnapshot 回填。[重要] 人天算法＝以「一個人×一天」為單位，把他當天所有工項的 slotRange 做**聯集**再 /480 分鐘、上限 1 人天 ⇒ 同一個上午被派兩件事只算 0.5（不灌水）、上午+下午才 1.0；廠商分攤＝當天人天依各工項自己的時長比例分攤到 respVendor（合計＝當天人天）。costModal()＝本月/上月/自訂區間＋單價就地編輯＋大數字（人天/金額，本地移工拆分）＋依責任廠商（求償依據·長條圖）＋依人員＋複製摘要/存圖；入口＝工單清單標題列「成本」鈕與工單展開頁 ⋯ 抽屜。_costCalc/_costBounds/_costRate/_money/_moneyBig/_md1。 // D0725-05 收尾包＋修 D0725-03/04 的同步漏洞：[重要] 只有 SYNC_TYPES 五類（people/machines/groups/managers/items）＋machineFields/codeVersion/dayCap 會上雲端，其餘 DS 欄位只在 localStorage → D0725-03 的 DS.lastBackup/bkErr 與 D0725-04 的 DS.sealed/sealLog **從來沒有真的同步**（宣稱「全公司同一份」是錯的）。修法＝①封單快照改一天一份文件存 dispatch/{SITE}/seals/{day}（_sealCol/_sealPush/_sealDrop/_sealSubscribe，unseal 與 _sealPrune 也刪雲端）②備份時間/失敗原因/bkWeek/sealLog 由 _metaPush() 寫進 site doc、site doc onSnapshot 以較新者回填。B 待上傳筆數＝_pendTrack/_pendPaint 包住每個 setDoc（原本一送出就顯示「已同步」，離線時其實還在本機佇列＝現場以為存好了）。C 授權名單改「寫死清單 ∪ 雲端 company.editors」＝加人不用發版；雲端只能加不能減（讀失敗/被清空都不會鎖住全公司）。D 舊工單清理：程式從來沒有清過（DS.items 無限成長→手機變慢、備份 JSON 撐破 900KB 就換自動備份失敗）＝工單頁顯示總筆數＋「清理 30 天前的 N 件」（_oldItems/_cleanOldModal，先強制備份再刪、二次確認、列出各日筆數與是否已封單）。E 手機斷點統一 700px（原本 560/700 兩套並存，iPad 直立 768 被當桌機）。 // D0725-04 示意圖 v4（41~52 全採納·封單選 A 分配區照常可改）：㊶~㊻封單＝DS.sealed[day]{at,by,ver,items 深拷貝,ppl,mac} 存雲端；sealDay/unsealDay＋DS.sealLog（留 50 筆·誰何時封/解）；renderSheetOne 已封單預設顯示快照（_sealView seal|live 可切），期間 window._sealLK 讓 personById/machineById 先查快照名冊＝人被改名/刪掉紙本仍印得出來、render 結束清掉；_sealDiff 比對快照 vs 目前分配區（戶別/內容/時段/起迄/管理/責任/扣款/需求人數/人員/機具；**勾完成與 seq 不算變動**）→ 工單橫幅「封單後有 N 處變動·看差異」＋_sealDiffModal；日期清單列加 已封單/未封單 徽章＋封單時間·封單人·變動數；PDF/截圖印的就是當下顯示的快照＝與簽名紙一致；_sealPrune() 快照只留 30 天（長期保存靠備份）。㊼~㊿工安：_pplRisk/_certStat/_hasCert/_itemCertWarn＝派工卡人員徽章勞安或證照過期轉紅底加註、30 天內到期轉黃，工單與 PDF 的人名也標，工項用到需證照機具但全組沒人登記證照→卡片紅字警告（**只提醒不擋**）；人員新增 p.certs[{k,d}]（editPerson 可增刪·人員卡顯示紅黃綠徽章·**不填完全不跳提醒**）。㊾㊿工單搜尋 _shQ/_shRunSearch/_shItemHay＝跨 10 天找戶別/內容/#號/流水號/人名/廠商/機具（空白分隔 AND、最多 60 筆），結果一筆一卡點擊跳該天工單。 // D0725-03 示意圖 v3（32~40 全採納·順延選 A 搬過去）＋修一個從沒被發現的真 bug：[BUG] toast() 全站被呼叫 5 次卻從未定義＝每次 ReferenceError，最嚴重是 fwdMove()「順延到今天」與每日上限設定的 `save();toast();renderBoard();` 同一行→renderBoard 永不執行＝資料改了畫面不動（看起來像功能壞掉）；本版補上 toast()＋_copyTxt/_copyFallback。㉜㉝㉞備份提醒＝DS.lastBackup{at,by,kind} 記在雲端（全公司同一個日期）＋工單頁常駐狀態列 _bkStatusRow()（≤10天綠字／>10天紅色警告條含 立即備份·稍後提醒[localStorage disp_bkSnooze 壓一天]／自動備份失敗原因 DS.bkErr 由 _bkFail() 寫入並顯示）㉟㊱㊲㊳順延改版（功能本來就有＝_fwdList/fwdMove/fwdPick，只是手機難按）＝橘色提示條主鈕滿版「看清單並順延到今天」＋標題自動判斷昨天/區間、fwdPick 確認清單改版（戶別/時段/日期/#號/人員·預設全勾·可個別取消·全選鈕·底部即時「順延 N 件到 今天」）㊴錯誤邊界 _safe(paneId,name,fn)+_errBox＝switchTab 四頁與 boot 的 renderBoard 全包，出錯只壞那一頁並顯示「你的資料沒有受影響」＋重抓/切分頁/展開技術訊息/複製訊息 ㊵今日完成清單 shDoneList(day)＝當天已勾完成且有 #號者一鍵複製（純 #號 or 完整清單），手動新增無 #號者另外標示；入口＝手機⋯抽屜 #shDone2＋桌機 #shDone。 // D0725-02 示意圖 v2（㉒~㉛ 全採納）：㉒㉓小組/管理人「編輯｜刪」合併成一個框切2格（.mg）㉔機具數量合併成一框3格「− N ＋」㉕工單展開頁手機工具列壓成一行（‹回清單＋日期＋⋯抽屜含 PDF/截圖/去分配區改這天；桌機檯面不動·四顆加 .hdOnly）㉖表格式/依人員在手機變成一框切2格等寬 ㉗手機把派工單表格改一筆一卡（表格與卡片同時產生·靠 .sh-tbl/.sh-cards CSS 依 700px 切換；依人員模式也卡片化＝一組一框：成員列＋工作卡＋未指派框）㉘卡片欄位＝項次+時段+戶別+#號 → 工作內容整行 → 流水號/責任/扣款/管理 → 人員·機具徽章 ㉙棟別分段可收合（_shTogSec，純 DOM 切換不重繪）㉚已完成＝淡灰底+已完成徽章+內容刪除線 ㉛PDF/截圖/列印一律用表格＝sheetExport 期間加 #sheetPaper.sh-export 強制顯示表格隱藏卡片、restore 移除。 // D0725-01 手機版面大改（示意圖 v1 全採納 1~21＋a/b）：①②頂列手機只留頁名/同步狀態/⋯更多（重抓·說明·備份·登出·版本收抽屜＝版號不再被切）③④分配區日期膠囊獨佔一行等寬＋第二行依工作/依人員＋更多同高 ⑤待帶入標題只留名稱＋筆數徽章·來源/更新時間降第二行 ⑥搜尋整行＋篩選/排序兩顆等寬（排序從抽屜拉出來）⑦⑧⑨⑩⑪手機待帶入改 stgMobRender＝依戶別分段可收合（整戶N筆帶入放段標）＋一筆一卡（逾期淡紅底·不用左色條）＋帶入三日鈕等寬滿版＋一次20筆 a待帶入手機預設收合（toggle 改收 #stgCtl）⑫⑬⑭⑮工單日期清單改 .bsec 大框分割＝整行滿版·整列可點展開·件數/人數大字·說明移到最下 ⑯⑰⑱⑲常用小組/管理人改 .bsec＝去左側色條（鐵律）·整行滿版·組名/人數/編輯刪同列 ⑳機具段落摘要徽章化 ㉑每天一列改 日期|狀態徽章|剩餘 三段對齊＋底色分辨·未派出不畫空進度條·超派整卡淡紅底 b手機操作列只留 −數量＋、明細/編輯/刪收進⋯（功能不減）。手機斷點統一 700px；人員/機具手機單欄併大框改分隔線。 // D0724-06 人員/機具清單版面：①修人員頁段落標題 SVG 亂碼（textContent→innerHTML，同 D0724-05 第 4 例）②B 卡片寬度上限 240px（原 1fr 會被 auto-fill 切成滿排、右邊空一大塊）②C 人員段落容器化（外框＋標題右側摘要：領班數/勞安過期/即將到期＋各段自己的「＋新增人員/移工」）③A' 機具卡標題列鎖一行（需證照徽章留第一行，只有名稱可縮＋title 顯示全名）③B 操作列 margin-top:auto 貼底＝同排卡片按鈕對齊 ③C 機具段落容器化（標題摘要：共N台/需證照N種/超派）③D(a) 備註內容只是「需證照」時不重複印。 // D0724-05 全站簡化：①分配區控制列只留三日膠囊+依工作/依人員+「更多」抽屜（小組/PDF/截圖收入），刪卡片/條列(固定卡片)、並排/上下 ②待帶入只留搜尋+「篩選」抽屜（輪次/初驗拆分/棟別/排序/天數收入），刪橫卡/直列(固定直列)、膠囊改可換行不溢出 ③手機隱藏說明橫幅 ④拖曳區上下分兩區(小組/人員)+虛線分隔 ⑤修 pchip/健檢/離線 SVG textContent→innerHTML 亂碼 ⑥工單只留 回清單/表格式·依人員/PDF/截圖/去改這天+「顯示設定」抽屜（全名徽章/免簽/字體/欄位收入），刪 匯出用標準字級/只放大主要欄位/責任廠商欄。 // D0724-01 比照 G95 防護三件套：①頂列「重抓」dispForceResync（清離線快取＋本機快照後重載＝卡舊資料解藥）②閒置守門 5 分鐘鎖存檔＋黃橫幅「重新連線」＋分頁背景≥5分回前景自動重抓（防舊分頁寫回）③版本閘門升級＝偵測新版 10 秒倒數自動重整（原本只轉唯讀要手動重整）。 ／ D0721-02 讀取成本根治：待帶入優先讀 G95 存好的精簡候選文件 _fields/dispatch_cands（_g95Subscribe 先訂閱 candRef，exists→cands 模式用 _g95CandList/_g95CandById，_g95Cands/srcStatus/importCandidate 走候選清單；不 exists→退回整包 defects _g95SubscribeDefects＝維持 D0718-01、可平滑上線）＝冷開讀 1 份取代 ~8000 筆。meta 訂閱不變。 ／ D0721-01 韌性小批：①登入文案不寫死人數（授權名單）②每週自動備份 _autoWeeklyBackup（本週首開靜默寫 dispatch/{SITE}/backups/{週}，無雲端/唯讀/>900KB 退回橫幅）③開機健檢 _dispHealthCheck（掃各集合同內容多份，>3 跳金色橫幅唯讀提示）。 ／ D0718-01 G95連動根治：待帶入改讀 live defects 集合（原讀凍結的 _fields/rows＝看不到 G95 勾選完成/刪除）＝_g95Subscribe 改 onSnapshot(projects/main/defects)：del墓碑排除、st:'d'完成補 actualDone（既有 _g95Cands/srcStatus 邏輯不動）；同時開 Firestore 本地快取 persistentLocalCache(多分頁、try/catch 保底退回 getFirestore)＝控讀取量。meta 訂閱不變。 ／ D0714-01 LOGIN_ALLOW 加第10人 jasonchao209（同步 G95 V0714-03＋Firestore 規則 isEditor）；D0707-02 工單微調：小組列跟著放大、表格式三欄(責任/扣款/管理)各自可切(責任預設隱藏)、字放大戶別等欄nowrap不擠、工具列改分段控制器+彩色圖示鈕(C+D混搭)；D0707-01=字體/排序/小組名稱;每次部署遞增
+var CODE_VERSION=49; // D1215-01 手機版面改成圓角暖色（照旅遊分帳的樣子，圖 T1、T3 到 T8）：分配區上面一張綠色摘要卡（還缺幾人、已出工幾人）、工作一筆一列前面加時段方塊、依工作與依人員切換搬到清單上方、底部導覽改浮起來的圓角列中間一顆橘色＋新增工作；點一筆、指派人員、編輯表單、工單、人員、機具都換成圓角卡片；樣式只在手機寬度生效，匯出 PDF 與截圖時整層關掉所以跟以前一樣，電腦版不動；功能一項沒少 ／ D1214-01 版面改版（手機簡潔版）：分配區改成一筆一列＋摘要列，點一筆開面板（指派人員、標記完成、編輯內容、設為跨兩天、刪除、來源）；指派人員改勾選面板（整組勾、今天狀況、已選與還缺即時算）；新增工作一顆鈕（從 G95 帶入或手動新增），待帶入清單手機預設收起；編輯表單時段四顆鈕、人員清單不捲動、機具加減鈕、底部固定完成取消儲存、刪除收進右上選單；工單日期列改表格式一天一列；人員頁手機一人一列（姓名、小組、公司工種、證照圖示、勞安到期）、說明收進問號；機具頁手機名稱整行、總台數加減、三天用量表格；備份提醒手機改成「更多」上的紅點；截圖與 PDF 匯出照舊用完整卡片；桌機版面不變；資料結構與同步層沒動。 ／ D0918-01 待辦 0x（同步層·單獨一版）：[真bug] 空快取首載（新裝置／無痕／重抓後）G95 的 meta 訂閱常比 dispatch 自己的 managers 集合快照先到，`_g95Subscribe` 看本機 DS.managers 是空的就把 14 位 g95_ 管理人當新人 push→save→flush 寫 14 份文件（頂列「待上傳 14 筆」就是它）；內容與雲端相同所以沒壞資料，但若雲端那份被人改過電話／備註／停用 m.off，新裝置一開就用空白蓋回去（_mt 較新者贏）。修法＝加閘門 `_g95MgrReady`（managers 集合拿到伺服器快照、或快取非空的快照才設；空快取的 fromCache 空快照不算）＋ `_g95MgrPending`（meta 先到只暫存名單、不 push 不 save）＋ `_g95MgrSnapArrived()` 快照到了再 `_g95MgrMerge()` 對帳補人＝雲端已有的同名一律不寫，真的新名字照樣補。行為不變：停用 m.off 保留、手動新增同名不重複。煙測 smoke_dispatch_g95mgr.js（舊版紅 D0902-02、新版綠）。 ／ D0902-02 線上手機實測（390px iframe·innerWidth 384）抓到：第二列「並排看兩天＋依工作/依人員＋更多」加上 `.spacer` 多吃一個 gap＝347px > 343px ⇒「更多」被擠到第三列（容器 Playwright 390 沒抓到＝差 6px）。修法＝≤700 隱藏 #ctrlRows .spacer＋#pairTog 內距 11→8、字 15→14。桌機不變。 ／ D0902-01 使用者截圖三件（示意圖 派工日切換_示意圖_20260902 圖2 方案B ⑥⑦⑧＋圖4 ⑫）：[真bug]⑫頂列「中文 ▾」下拉字看不見＝`.appbar .sub button{color:#fff;background:rgba(255,255,255,.18)}` 連下拉裡的 .btn 一起吃到（線上實測 color 白／底白 18%）⇒ 補 `.appbar .sub .dd-menu .btn` 回一般按鈕外觀。⑥⑦⑧派工日改**單選**＝DS.selDay(0/1/2)＋DS.selPair「並排看兩天」開關（舊的三顆可同時亮兩顆＝一般人看不懂在做什麼）；`_setSel()` 同步寫回 DS.selDays ⇒ selOffs/capScope/帶入鈕/工單「去改這天」零改動；migrate 由舊 selDays 推出 selDay/selPair；並排規則：今天/明天＝＋隔天、後天＝明天＋後天。膠囊字面改「今天／明天／後天 ＋ 日期」（_dayRel 走 _UI 翻譯，補 5 個字典詞）＋左側標籤「派工日」。桌機：派工日＋並排開關＋依工作/依人員＋更多併成一列（第二列拿掉）；手機（≤700）膠囊仍獨佔一行等寬（兩行字：今天／日期）、第二行 並排開關＋依工作/依人員＋更多。[順帶查證] 開新分頁首載會把 14 位 G95 同步管理人重寫上雲端（空快取時 G95 meta 先到就當新人補進去）＝內容相同無壞資料，但若雲端有人改過電話會被蓋空 ⇒ 列待辦、本版不動。 ／ D0827-04 [真bug] **`.no-print` 在 dispatch 從來沒有 CSS 定義**（`@media print` 也沒有）——4 個元素掛著它：既有的 `fbPendBar`／`fwdBanner`，與 D0827-01 新加的安全提醒空狀態與「改」按鈕。**後果＝安全提醒設定好之後，那顆「改」按鈕會被 PDF／截圖拍進紙本**（工單匯出走 `#sheetPaper.sh-export`）。修法＝補兩行 CSS：`@media print{.no-print{display:none!important}}` 與 `#sheetPaper.sh-export .no-print{display:none!important}`。[重要] 這是 V0819-07「寫了白名單／開關卻沒有任何元素用它＝等於沒有這個機制」的**反面同型病**：元素有、機制沒有。以後掛任何 class 之前，當場 grep 一次那個 class 在 CSS 裡有沒有定義。 ／ D0827-03 線上真資料「看畫面」才抓到的兩件（覆蓋率數字漂亮不代表畫面對）：[真bug] **日期的斜線被當成分隔符**——「8/27室內及馬桶巡視清理」在畫面上被切成「8、27」，因為切段正規表示式把 `/` 列為分隔字元。修法＝翻譯前先把 `數字/數字` 的斜線換成私有區字元 \uE000（非中文 ⇒ 走原樣保留分支），組裝完再由 `_unPH()` 還原成 `/`；快取 key 仍用原字串。[補詞] 截圖上肉眼可見的孤字與未收錄：清除（「打除清除」只剩一個『除』掛在那）／接待區／動線／施工／冷熱水／支援／塞／轉，共 8 詞。[線上實測] D0827-02 在 dispatch 線上真實 276 筆工單上「整條全翻出」＝**83%**（比離線估的 75.7% 高，因為整句片語命中沒算進離線估算）。 ／ D0827-02 詞庫補強（**線上 preview 真資料實測後才發現的落差**）：D0827-01 的基底詞庫是拿 G95 缺失內容（17,976 筆）建的，估「整條全翻出 70.2%」；上 preview 用 **dispatch 線上真實 276 筆工單**跑，實際只有 **47.5%** ⇒ **點工的工作內容跟 G95 缺失用語根本是兩套**：抹縫類（客浴地磚抹縫／陽台二丁掛抹縫…）詞庫本來就涵蓋，但**清潔／巡視／點工特有用語整批沒收**（未收錄 TOP：掃 63／順延 33／巡視 31／驗屋 28／一樓大應 27／備水 27／廁所 27／拖鞋放置 27／棟 25／往下 19／店鋪／配合／生鏽／紙膠帶殘膠）。本版補 **44 詞＋8 條整句片語**（分兩輪：第一輪 30 詞後線上真資料回測 47.5%→75.7%，第二輪再補 14 個零星詞）（清掃／巡視／驗屋／順延／大廳／備水／廁所／拖鞋／放置／店鋪／打除／保護／分料／防颱／生鏽／紙膠帶／殘膠…）。[重要] **這正是「動到判定一定要上 preview 拿真資料跑」的實例——假資料與別的系統的資料都測不出來。**[順帶發現] 真資料有兩個錯字：「一樓**大應**」（＝大廳·27 筆）與「**臥是一**木門框」（＝臥室一·3 筆），兩個都先收進詞庫讓它翻得出來，但建議使用者改資料。 ／ D0827-01 外籍移工自動翻譯（示意圖 v1 ①~⑩⑭~⑰＋A①·使用者「依你建議去做」定案；B＝QR 公開頁本版不做，留下一版）：①頂列語言鈕（中文/印尼/越南/泰/英·只記在這台裝置 localStorage disp_lang·不上雲端 ⇒ 你用中文、移工用印尼文互不干擾）②③畫面固定文字字典 _UI（表頭/時段/狀態·查不到就回原文＝新字串不翻也不會壞）④⑤⑥⑦派工單雙語＝中文在上、外語小一號在下（同一格·不多開欄位·紙本寬度不變）；表格式/依人員/未指派三處＋手機卡片＋分配區派工卡；翻不出來的詞照印中文＋橘色虛線標「未收錄」（禁止猜測鐵律，絕不亂猜）；PDF/截圖/列印沿用既有那套＝印出來就是雙語紙本。⑧⑨⑩人員新增 p.lang「母語」（人員編輯表格＋人員 modal 兩處共用 _langSelHTML 單一出處）；依人員模式 _grpLang(members)＝**整組同一個非中文母語才切**，混合組退回畫面語言（否則同一張紙會出現兩種語言）；沒填＝跟著畫面語言走。走既有 SYNC_TYPES.people ⇒ 零同步改動。⑭⑮⑯⑰工地用語對照表 lexModal()：基底 _LEX_BASE **248 詞**＝從 defects_FULL_backup_20260720（17,976 筆真實缺失內容）抓詞頻建成，實測**中文字元覆蓋率 89.0%、整條全翻出 70.2%**（泰文 72 條未填＝顯示未收錄，不亂填）；雲端 dispatch/lexicon 單一文件（terms 校正/新增＋miss 未收錄清單）＝全員共用、可現場校正，走既有 dispatch/** 萬用字元規則 ⇒ **零 Firestore 規則改動**。[重要] 未收錄計數走 _lexScanMiss() 掃近 30 天工單重算，**不是靠畫面重繪累加**（累加會隨重繪爆量＝假數字）。[效能] _lexIdx() 首字索引＝每個位置只比對同首字的少數幾個詞，不是每字掃 248 詞；_trC 譯文快取上限 4000 筆。[零迴歸] _uiLang==='zh'（預設）時 _bi/_th 直接回 esc(原文)＝行為與 D0824-01 完全相同。A①派工單頂端雙語安全提醒 DS.safety（走 _metaPush 上 site doc＋onSnapshot 回填＝全公司同一份）。[誠實說明] 翻譯是**逐詞對照、不是通順句子**——移工看得懂「哪個房間、什麼東西、要做什麼」，詞庫 modal 已明寫建議請現場移工看過一輪。 ／ D0824-01 純名單版：LOGIN_ALLOW 10→7（移除 54jasonju/cchaling/jasonchao209·使用者 0824 指示·同步 G95 V0824-01＋Firestore 規則 10→7；雲端 company.editors 欄位不存在＝寫死名單即全部）。無 UI／邏輯改動。 ／ D0817-01 純名單版：LOGIN_ALLOW 恢復 huchingmingian（9→10 人·使用者 0817 指示·Firestore 規則同步 9→10）。無 UI／邏輯改動。 // D0816-01 純名單版：LOGIN_ALLOW 移除 huchingmingian（10→9 人·Firestore 規則已同日先行發布 10→9）。無 UI／邏輯改動。 // D0726-01 人員批次編輯改善（示意圖 v8·78~84 全做·選 A）＝解決使用者「好多方塊·有密集恐懼」：⑦⑧輸入框只留一條底線（.uin，focus 才變藍加粗）⑦⑨有值深/沒值淡（.uin.empty 虛線＋placeholder「—」）⑧⓪四個勾選框改成點一下切換的徽章 .ptag（移工/領班/勞保/健保，亮=有·灰=無，比小勾選框好按）⑧①隔列淡底色斑馬紋＋整列 hover ⑧②勞安到期直接上色（過期紅/30天內黃）⑧③「身分/保險」四欄併一組（表頭合併·左側分隔線，欄位 12→9）⑧④新增未填完的列淡黃底＋姓名欄金色底線。[版號] 一律用台北時間取日期（容器是 UTC，晚上會差一天 ⇒ D0725-02~09 其實都該是 D0726）。 // D0725-09 控件尺寸規格化＋修「需證照」真 bug：[真bug] `.fld input,.fld select,.fld textarea{width:100%}` 連 checkbox 也撐成滿寬 ⇒ 新增機具「需證照」文字被擠成兩行（D0725-08 我改錯方向、又沒看截圖驗證＝使用者「看來你都沒有檢查」）。修法＝`.fld input[type=checkbox]{width:20px!important;flex:none}`＋拿掉獨立外框改 `.ck-inline`（使用者：不要獨立方塊）。**新增控件尺寸規格 :root{--h-form:40px;--h-ctl:40px;--h-mini:26px;--h-tog:32px}**＋`.eqrow`（同一列並排控件一律等高·box-sizing:border-box·min-height:0）＝修分配區「篩選▾／排序」左右高度不一（使用者：我很在意這個·請列入規定）；人員卡展開鈕 `.pcard .toggle` 改 32×32 正方形（原本太小）。 // D0725-08 示意圖 v7（66~77 全做＋圖9 選 A）桌機版面：⑥⑥⑥⑦工單日期清單改「週→天」（_wkStart/_shWeekOpen，本週預設展開、其他週收合；週列彙總 幾天/幾件/幾人出工/完成/未封單N天）⑥⑧⑥⑨⑦⓪常用小組＝.grow grid（組名固定 170px→**人員名稱上下對齊**）、成員接在組名後不換第二列（超過 6 人顯示 +N＋title 全名）、人數徽章/成員徽章/編輯刪按鈕**統一 26px 同高**（使用者批註「要一樣大」）、整段可收合**預設收起**（localStorage disp_grpOpen）⑦①⑦②⑦③管理人改「停用」＝m.off（停用者不進派工 datalist、不列入計數、收到「已停用」段預設收合、可啟用）＋來源徽章 G95 同步/手動新增＋段落說明「刪了下次同步會回來、離職請用停用」＋刪除 confirm 也警告；**原因＝_g95Subscribe 收到 meta.managers 只比對同名就自動新增，刪掉必回來**⑦⑤新增機具「需證照」勾選框與文字同一行左對齊·高度齊平（原本勾選框置中在上、文字在下）⑦⑥人員批次編輯桌機改橫式表格 _pplEditTable（一人一列·格子直接改·勞安到期底色紅黃），手機維持直式卡（.ptbl-wrap/.pcards-edit 以 700px 切換）⑦⑦領班一律排最前＝新增 _byForeman()，工單表格式/依人員/PDF/分配區派工卡四處共用。圖9 A：工單開放「完成」勾選（其他欄位仍唯讀）＝表格與卡片都加 .shDoneCk、勾了一併觸發 _syncFeedback 回報 G95；**看封單快照時不給勾**（_canTick=!_viewSeal&&!_readonly）、**匯出/列印隱藏該欄**（#sheetPaper.sh-export .shDone{display:none}）＝紙本不受影響。 // D0725-07 G95 回寫（dispatch 端）：[重要] 回寫鏈路 V0701-46 早就存在（dispatch 勾完成→寫 dispatch/G95/feedback/{refId}→G95 頁首「派工回報 N」→確認完成→pwoMarkDone 正常銷項＋刪回報），SITE 預設 G95 與 G95 端寫死路徑一致、setupDispatchFeedback 也有呼叫；實際等於沒作用的三個洞：①_syncFeedback 只在 it._live 才回報，而 _live 是「帶入當下候選是否 ready」，冷開機時為 false → 那筆永遠不回報（本版改 _canReport＝_live 或 _isRealRef(refId) 現在對得到 G95 候選/列）②勾完成後零回饋（本版 toast 明說已回報/找不到對應/手動無#號）③送出後看不到狀態（本版 _fbSubscribe 訂閱 dispatch/{SITE}/feedback → 派工卡「已回報·等 G95 確認」徽章＋分配區頂部 renderFbPendBar 提示總數與去哪按）。今日完成清單同步標出 已回報N件/找不到對應N件/無#號N件。 // D0725-06 示意圖 v5（53~58，使用者選 C 統一單價）＝點工成本統計：DS.rate{local,mig} 只有兩個數字·不存任何個人薪資（無薪資隱私問題）、隨 _metaPush 上 site doc 並由 onSnapshot 回填。[重要] 人天算法＝以「一個人×一天」為單位，把他當天所有工項的 slotRange 做**聯集**再 /480 分鐘、上限 1 人天 ⇒ 同一個上午被派兩件事只算 0.5（不灌水）、上午+下午才 1.0；廠商分攤＝當天人天依各工項自己的時長比例分攤到 respVendor（合計＝當天人天）。costModal()＝本月/上月/自訂區間＋單價就地編輯＋大數字（人天/金額，本地移工拆分）＋依責任廠商（求償依據·長條圖）＋依人員＋複製摘要/存圖；入口＝工單清單標題列「成本」鈕與工單展開頁 ⋯ 抽屜。_costCalc/_costBounds/_costRate/_money/_moneyBig/_md1。 // D0725-05 收尾包＋修 D0725-03/04 的同步漏洞：[重要] 只有 SYNC_TYPES 五類（people/machines/groups/managers/items）＋machineFields/codeVersion/dayCap 會上雲端，其餘 DS 欄位只在 localStorage → D0725-03 的 DS.lastBackup/bkErr 與 D0725-04 的 DS.sealed/sealLog **從來沒有真的同步**（宣稱「全公司同一份」是錯的）。修法＝①封單快照改一天一份文件存 dispatch/{SITE}/seals/{day}（_sealCol/_sealPush/_sealDrop/_sealSubscribe，unseal 與 _sealPrune 也刪雲端）②備份時間/失敗原因/bkWeek/sealLog 由 _metaPush() 寫進 site doc、site doc onSnapshot 以較新者回填。B 待上傳筆數＝_pendTrack/_pendPaint 包住每個 setDoc（原本一送出就顯示「已同步」，離線時其實還在本機佇列＝現場以為存好了）。C 授權名單改「寫死清單 ∪ 雲端 company.editors」＝加人不用發版；雲端只能加不能減（讀失敗/被清空都不會鎖住全公司）。D 舊工單清理：程式從來沒有清過（DS.items 無限成長→手機變慢、備份 JSON 撐破 900KB 就換自動備份失敗）＝工單頁顯示總筆數＋「清理 30 天前的 N 件」（_oldItems/_cleanOldModal，先強制備份再刪、二次確認、列出各日筆數與是否已封單）。E 手機斷點統一 700px（原本 560/700 兩套並存，iPad 直立 768 被當桌機）。 // D0725-04 示意圖 v4（41~52 全採納·封單選 A 分配區照常可改）：㊶~㊻封單＝DS.sealed[day]{at,by,ver,items 深拷貝,ppl,mac} 存雲端；sealDay/unsealDay＋DS.sealLog（留 50 筆·誰何時封/解）；renderSheetOne 已封單預設顯示快照（_sealView seal|live 可切），期間 window._sealLK 讓 personById/machineById 先查快照名冊＝人被改名/刪掉紙本仍印得出來、render 結束清掉；_sealDiff 比對快照 vs 目前分配區（戶別/內容/時段/起迄/管理/責任/扣款/需求人數/人員/機具；**勾完成與 seq 不算變動**）→ 工單橫幅「封單後有 N 處變動·看差異」＋_sealDiffModal；日期清單列加 已封單/未封單 徽章＋封單時間·封單人·變動數；PDF/截圖印的就是當下顯示的快照＝與簽名紙一致；_sealPrune() 快照只留 30 天（長期保存靠備份）。㊼~㊿工安：_pplRisk/_certStat/_hasCert/_itemCertWarn＝派工卡人員徽章勞安或證照過期轉紅底加註、30 天內到期轉黃，工單與 PDF 的人名也標，工項用到需證照機具但全組沒人登記證照→卡片紅字警告（**只提醒不擋**）；人員新增 p.certs[{k,d}]（editPerson 可增刪·人員卡顯示紅黃綠徽章·**不填完全不跳提醒**）。㊾㊿工單搜尋 _shQ/_shRunSearch/_shItemHay＝跨 10 天找戶別/內容/#號/流水號/人名/廠商/機具（空白分隔 AND、最多 60 筆），結果一筆一卡點擊跳該天工單。 // D0725-03 示意圖 v3（32~40 全採納·順延選 A 搬過去）＋修一個從沒被發現的真 bug：[BUG] toast() 全站被呼叫 5 次卻從未定義＝每次 ReferenceError，最嚴重是 fwdMove()「順延到今天」與每日上限設定的 `save();toast();renderBoard();` 同一行→renderBoard 永不執行＝資料改了畫面不動（看起來像功能壞掉）；本版補上 toast()＋_copyTxt/_copyFallback。㉜㉝㉞備份提醒＝DS.lastBackup{at,by,kind} 記在雲端（全公司同一個日期）＋工單頁常駐狀態列 _bkStatusRow()（≤10天綠字／>10天紅色警告條含 立即備份·稍後提醒[localStorage disp_bkSnooze 壓一天]／自動備份失敗原因 DS.bkErr 由 _bkFail() 寫入並顯示）㉟㊱㊲㊳順延改版（功能本來就有＝_fwdList/fwdMove/fwdPick，只是手機難按）＝橘色提示條主鈕滿版「看清單並順延到今天」＋標題自動判斷昨天/區間、fwdPick 確認清單改版（戶別/時段/日期/#號/人員·預設全勾·可個別取消·全選鈕·底部即時「順延 N 件到 今天」）㊴錯誤邊界 _safe(paneId,name,fn)+_errBox＝switchTab 四頁與 boot 的 renderBoard 全包，出錯只壞那一頁並顯示「你的資料沒有受影響」＋重抓/切分頁/展開技術訊息/複製訊息 ㊵今日完成清單 shDoneList(day)＝當天已勾完成且有 #號者一鍵複製（純 #號 or 完整清單），手動新增無 #號者另外標示；入口＝手機⋯抽屜 #shDone2＋桌機 #shDone。 // D0725-02 示意圖 v2（㉒~㉛ 全採納）：㉒㉓小組/管理人「編輯｜刪」合併成一個框切2格（.mg）㉔機具數量合併成一框3格「− N ＋」㉕工單展開頁手機工具列壓成一行（‹回清單＋日期＋⋯抽屜含 PDF/截圖/去分配區改這天；桌機檯面不動·四顆加 .hdOnly）㉖表格式/依人員在手機變成一框切2格等寬 ㉗手機把派工單表格改一筆一卡（表格與卡片同時產生·靠 .sh-tbl/.sh-cards CSS 依 700px 切換；依人員模式也卡片化＝一組一框：成員列＋工作卡＋未指派框）㉘卡片欄位＝項次+時段+戶別+#號 → 工作內容整行 → 流水號/責任/扣款/管理 → 人員·機具徽章 ㉙棟別分段可收合（_shTogSec，純 DOM 切換不重繪）㉚已完成＝淡灰底+已完成徽章+內容刪除線 ㉛PDF/截圖/列印一律用表格＝sheetExport 期間加 #sheetPaper.sh-export 強制顯示表格隱藏卡片、restore 移除。 // D0725-01 手機版面大改（示意圖 v1 全採納 1~21＋a/b）：①②頂列手機只留頁名/同步狀態/⋯更多（重抓·說明·備份·登出·版本收抽屜＝版號不再被切）③④分配區日期膠囊獨佔一行等寬＋第二行依工作/依人員＋更多同高 ⑤待帶入標題只留名稱＋筆數徽章·來源/更新時間降第二行 ⑥搜尋整行＋篩選/排序兩顆等寬（排序從抽屜拉出來）⑦⑧⑨⑩⑪手機待帶入改 stgMobRender＝依戶別分段可收合（整戶N筆帶入放段標）＋一筆一卡（逾期淡紅底·不用左色條）＋帶入三日鈕等寬滿版＋一次20筆 a待帶入手機預設收合（toggle 改收 #stgCtl）⑫⑬⑭⑮工單日期清單改 .bsec 大框分割＝整行滿版·整列可點展開·件數/人數大字·說明移到最下 ⑯⑰⑱⑲常用小組/管理人改 .bsec＝去左側色條（鐵律）·整行滿版·組名/人數/編輯刪同列 ⑳機具段落摘要徽章化 ㉑每天一列改 日期|狀態徽章|剩餘 三段對齊＋底色分辨·未派出不畫空進度條·超派整卡淡紅底 b手機操作列只留 −數量＋、明細/編輯/刪收進⋯（功能不減）。手機斷點統一 700px；人員/機具手機單欄併大框改分隔線。 // D0724-06 人員/機具清單版面：①修人員頁段落標題 SVG 亂碼（textContent→innerHTML，同 D0724-05 第 4 例）②B 卡片寬度上限 240px（原 1fr 會被 auto-fill 切成滿排、右邊空一大塊）②C 人員段落容器化（外框＋標題右側摘要：領班數/勞安過期/即將到期＋各段自己的「＋新增人員/移工」）③A' 機具卡標題列鎖一行（需證照徽章留第一行，只有名稱可縮＋title 顯示全名）③B 操作列 margin-top:auto 貼底＝同排卡片按鈕對齊 ③C 機具段落容器化（標題摘要：共N台/需證照N種/超派）③D(a) 備註內容只是「需證照」時不重複印。 // D0724-05 全站簡化：①分配區控制列只留三日膠囊+依工作/依人員+「更多」抽屜（小組/PDF/截圖收入），刪卡片/條列(固定卡片)、並排/上下 ②待帶入只留搜尋+「篩選」抽屜（輪次/初驗拆分/棟別/排序/天數收入），刪橫卡/直列(固定直列)、膠囊改可換行不溢出 ③手機隱藏說明橫幅 ④拖曳區上下分兩區(小組/人員)+虛線分隔 ⑤修 pchip/健檢/離線 SVG textContent→innerHTML 亂碼 ⑥工單只留 回清單/表格式·依人員/PDF/截圖/去改這天+「顯示設定」抽屜（全名徽章/免簽/字體/欄位收入），刪 匯出用標準字級/只放大主要欄位/責任廠商欄。 // D0724-01 比照 G95 防護三件套：①頂列「重抓」dispForceResync（清離線快取＋本機快照後重載＝卡舊資料解藥）②閒置守門 5 分鐘鎖存檔＋黃橫幅「重新連線」＋分頁背景≥5分回前景自動重抓（防舊分頁寫回）③版本閘門升級＝偵測新版 10 秒倒數自動重整（原本只轉唯讀要手動重整）。 ／ D0721-02 讀取成本根治：待帶入優先讀 G95 存好的精簡候選文件 _fields/dispatch_cands（_g95Subscribe 先訂閱 candRef，exists→cands 模式用 _g95CandList/_g95CandById，_g95Cands/srcStatus/importCandidate 走候選清單；不 exists→退回整包 defects _g95SubscribeDefects＝維持 D0718-01、可平滑上線）＝冷開讀 1 份取代 ~8000 筆。meta 訂閱不變。 ／ D0721-01 韌性小批：①登入文案不寫死人數（授權名單）②每週自動備份 _autoWeeklyBackup（本週首開靜默寫 dispatch/{SITE}/backups/{週}，無雲端/唯讀/>900KB 退回橫幅）③開機健檢 _dispHealthCheck（掃各集合同內容多份，>3 跳金色橫幅唯讀提示）。 ／ D0718-01 G95連動根治：待帶入改讀 live defects 集合（原讀凍結的 _fields/rows＝看不到 G95 勾選完成/刪除）＝_g95Subscribe 改 onSnapshot(projects/main/defects)：del墓碑排除、st:'d'完成補 actualDone（既有 _g95Cands/srcStatus 邏輯不動）；同時開 Firestore 本地快取 persistentLocalCache(多分頁、try/catch 保底退回 getFirestore)＝控讀取量。meta 訂閱不變。 ／ D0714-01 LOGIN_ALLOW 加第10人 jasonchao209（同步 G95 V0714-03＋Firestore 規則 isEditor）；D0707-02 工單微調：小組列跟著放大、表格式三欄(責任/扣款/管理)各自可切(責任預設隱藏)、字放大戶別等欄nowrap不擠、工具列改分段控制器+彩色圖示鈕(C+D混搭)；D0707-01=字體/排序/小組名稱;每次部署遞增
 window._PREVIEW=/preview\.html$/i.test(location.pathname||'');
 var SITE=(function(){try{return (new URLSearchParams(location.search).get('site')||'G95').toUpperCase().replace(/[^A-Z0-9]/g,'')||'G95';}catch(e){return 'G95';}})();
 var LOGIN_ALLOW=['a0972955084@gmail.com','benchiapj@gmail.com','nasa.jetta@gmail.com','guoxiang0821@gmail.com','chenbobin371@gmail.com','abc128154614@gmail.com','huchingmingian@gmail.com'];
@@ -2122,7 +2452,7 @@ function _safe(paneId,name,fn){
 function switchTab(name){
   document.querySelectorAll('.navitem').forEach(function(t){t.classList.toggle('on',t.dataset.tab===name);});
   ['board','sheet','people','machine'].forEach(function(n){document.getElementById('pane-'+n).style.display=(n===name?'':'none');});
-  document.getElementById('appTitle').textContent=name==='people'?'人員清單':name==='machine'?'機具清單':name==='sheet'?'派工單':'點工派遣（分配區）';
+  document.getElementById('appTitle').textContent=name==='people'?'人員清單':name==='machine'?'機具清單':name==='sheet'?'派工單':(_isMob()?'點工派遣':'點工派遣（分配區）');
   if(name==='people')_safe('pane-people','renderPeople',renderPeople);
   if(name==='machine')_safe('pane-machine','renderMachine',renderMachine);
   if(name==='board')_safe('pane-board','renderBoard',renderBoard);
@@ -2984,7 +3314,8 @@ function renderBoard(){
   document.querySelectorAll('#vmSeg button').forEach(function(b){b.classList.toggle('on',b.dataset.vm===(DS.viewMode||'work'));});
   renderStaging();
   var area=document.getElementById('capArea');area.innerHTML='';
-  if((DS.viewMode||'work')==='person'){renderPersonView(area);}
+  (function(){var o=document.getElementById('t1PSeg');if(o&&o.parentNode)o.parentNode.removeChild(o);})();
+  if((DS.viewMode||'work')==='person'){if(_isMob()&&!window._mbExport){var _sr=_t1SegRow('人員');_sr.className+=' t1-p';_sr.id='t1PSeg';var _sg0=document.getElementById('staging');if(_sg0&&_sg0.parentNode)_sg0.parentNode.insertBefore(_sr,_sg0);else area.appendChild(_sr);}renderPersonView(area);}
   else{renderWorkCards(area);}   // D0724-05 固定卡片（刪卡片/條列切換）
   _mbSyncStaging();_mbBkDot();   // D1214-01 手機：待帶入平常收起、備份提醒紅點
 }
@@ -3068,37 +3399,62 @@ function _mbCandCount(){
     return list.length;
   }catch(e){return 0;}
 }
-/* 圖 A：手機分配區主畫面 */
+/* 圖 T1：手機分配區主畫面（圓角暖色）。時段方塊、人名圓形字、依工作／依人員切換列 */
+function _t1SlotCls(it){if(it.done)return 's-done';if(it.slotType==='custom')return 's-cus';return it.slot==='am'?'s-am':it.slot==='pm'?'s-pm':'s-full';}
+function _t1Tile(it,extra){return '<span class="t1-tile'+(extra?' '+extra:'')+' '+_t1SlotCls(it)+'">'+esc(slotLabel(it))+'</span>';}
+function _t1Av(p){
+  var s=String((p&&(p.id||p.name))||'');var h=0;for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))>>>0;}
+  var nm=String((p&&p.name)||'').trim();var ch='';try{ch=Array.from(nm)[0]||'';}catch(e){ch=nm.charAt(0);}
+  return '<span class="t1-av c'+(h%6)+'" data-ch="'+esc(ch||'?')+'" aria-hidden="true"></span>';
+}
+function _t1SegRow(title){
+  var d=document.createElement('div');d.className='t1-sec t1-noexp';
+  var vm=(DS.viewMode||'work');var lab={work:'依工作',person:'依人員'};
+  Array.prototype.forEach.call(document.querySelectorAll('#vmSeg button'),function(b){var k=b.getAttribute('data-vm');if(k&&b.textContent)lab[k]=b.textContent;});
+  d.innerHTML='<b>'+esc(title||'工作')+'</b><div class="seg t1-vm" role="group" aria-label="檢視方式">'+['work','person'].map(function(k){
+    return '<button type="button" data-vm="'+k+'"'+(vm===k?' class="on"':'')+' aria-pressed="'+(vm===k?'true':'false')+'">'+esc(lab[k])+'</button>';}).join('')+'</div>';
+  Array.prototype.forEach.call(d.querySelectorAll('button'),function(b){b.onclick=function(){var k=b.getAttribute('data-vm');if((DS.viewMode||'work')===k)return;DS.viewMode=k;save();renderBoard();};});
+  return d;
+}
+/* 匯出時把圓角暖色整層關掉（body 加 x1），PDF／截圖跟改版前一樣 */
+var _x1n=0;   // 同時有幾個匯出在跑（連點兩次時，要等最後一個做完才開回來）
+function _x1(on){try{_x1n=on?_x1n+1:Math.max(0,_x1n-1);document.body.classList.toggle('x1',_x1n>0);}catch(e){}}
 function _mbRenderBoard(area){
   var offs=selOffs();
-  var board=document.createElement('div');board.className='board mb-board';board.style.gridTemplateColumns='1fr';
+  var board=document.createElement('div');board.className='board mb-board'+(offs.length>1?' mb-pair':'');board.style.gridTemplateColumns='1fr';
   var nCand=_mbCandCount();
   offs.forEach(function(off){
     var day=dayOf(off);var its=itemsOn(day).slice().sort(byDispatch);var conf=conflictsFor(day);
     var lack=0;its.forEach(function(it){if(it.done)return;var n=(it.assignees||[]).length,r=+it.reqCount||0;if(n<r)lack+=r-n;});
     var cap=_dayCapVal();var over=cap>0&&its.length>cap;
     var col=document.createElement('div');col.className='col mb-col d'+off;col.id='day_'+off;
-    var h='<div class="mb-sum"><b>'+esc(_dayRel(off))+' '+esc(dayLabel(off))+'</b><span class="mb-sum-n">'+its.length+' 件 · 出工 '+dayHeads(day)+' 人</span>'+
-      (lack?'<span class="mb-red">還缺 '+lack+' 人</span>':'')+
-      (over?'<span class="mb-red">'+_MBI.warn+' 超上限 '+(its.length-cap)+'</span>':'')+'</div>';
+    var h='<div class="mb-sum t1-hero"><div class="t1-hero-d">'+esc(_dayRel(off))+'</div>'+
+      '<div class="t1-hero-t">'+esc(dayLabel(off))+' · <span class="mb-sum-n">工作 '+its.length+' 件</span></div>'+
+      '<div class="t1-hero-in"><div class="t1-kpi'+(lack?' bad':'')+'"><small>還缺</small> <b>'+lack+'<i> 人</i></b></div>'+
+      '<div class="t1-kpi"><small>已出工</small> <b>'+dayHeads(day)+'<i> 人</i></b></div></div>'+
+      (over?'<div class="t1-hero-w">'+_MBI.warn+' 超上限 '+(its.length-cap)+'</div>':'')+'</div>';
+    h+='<div class="t1-sec-slot"></div>';
     h+='<div class="mb-list">';
     if(!its.length)h+='<div class="mb-empty">這天還沒有工作</div>';
     its.forEach(function(it){
       var s=_mbStat(it);var names=_mbNames(it);var macs=_mbMacs(it);var w=_mbWarns(it,conf);
       var l3=(names.length?names.join('、'):('需求 '+(+it.reqCount||0)+' 人'))+' · '+(macs.length?macs.join('、'):'無機具');
       h+='<div class="mb-job'+(it.done?' done':'')+'" data-id="'+esc(it.id)+'" role="button" tabindex="0">'+
-        '<div class="mb-j1"><b class="mb-unit">'+esc(it.unit||'(未填戶別)')+'</b><span class="mb-slot">'+esc(slotLabel(it))+'</span>'+
+        _t1Tile(it,'mb-slot')+
+        '<div class="mb-jb"><div class="mb-j1"><b class="mb-unit">'+esc(it.unit||'(未填戶別)')+'</b>'+
           (it.crossId?'<span class="mb-tag">跨兩天</span>':'')+
           '<span class="mb-st'+(s.c?' '+s.c:'')+'">'+esc(s.t)+'</span>'+_MBI.chev+'</div>'+
         '<div class="mb-j2">'+_bi(it.content||'(未填工作內容)')+'</div>'+
         '<div class="mb-j3">'+esc(l3)+'</div>'+
         (w.length?'<div class="mb-j4">'+_MBI.warn+' '+esc(w.join(' · '))+'</div>':'')+
-      '</div>';
+      '</div></div>';
     });
     h+='</div>';
     h+='<button class="btn primary mb-add" data-off="'+off+'">'+_MBI.plus+' 新增工作</button>';
-    if(nCand>0&&off===offs[0]&&!window._mbStgOpen)h+='<div class="mb-hint">待帶入 '+nCand+' 件，點「＋ 新增工作」就能選</div>';
+    if(nCand>0&&off===offs[0]&&!window._mbStgOpen)h+='<div class="mb-hint">待帶入 '+nCand+' 件，'+(offs.length>1?'點「＋ 新增工作」就能選':'點下面「＋」就能選')+'</div>';
     col.innerHTML=h;
+    var slot=col.querySelector('.t1-sec-slot');
+    if(slot){if(off===offs[0])slot.parentNode.replaceChild(_t1SegRow('工作'),slot);else slot.parentNode.removeChild(slot);}
     col.querySelectorAll('.mb-job').forEach(function(el){
       el.onclick=function(){_mbJobSheet(el.getAttribute('data-id'));};
       el.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();_mbJobSheet(el.getAttribute('data-id'));}};
@@ -3108,10 +3464,18 @@ function _mbRenderBoard(area){
   });
   area.appendChild(board);
 }
+/* 底部中間的「＋」：新增工作到目前選的那一天 */
+function _t1NavAdd(){
+  try{var mm=document.getElementById('modalMask');if(mm&&mm.classList.contains('on'))return;}catch(e){}   // 已經開著表單或面板就不動，免得把沒存的內容換掉
+  try{var pb=document.getElementById('pane-board');if(pb&&pb.style.display==='none')switchTab('board');}catch(e){}
+  var offs=selOffs();var off=offs.length?offs[0]:0;
+  if(offs.length>1&&offs.indexOf(DS.selDay)>=0)off=DS.selDay;   // 並排看兩天時，加到亮著的那一天
+  _mbAddSheet(off);
+}
 /* 「＋ 新增工作」：選從追蹤總表帶入，或手動新增 */
 function _mbAddSheet(off){
   var box=document.getElementById('modalBox');var nCand=_mbCandCount();
-  box.innerHTML='<div class="mb-sh-hd"><div class="mb-sh-t"><b>新增工作</b><span class="mb-sub">'+esc(_dayRel(off))+' '+esc(dayLabel(off))+'</span></div><button class="btn sm" id="mbClose">關閉</button></div>'+
+  box.innerHTML='<div class="t1-grab"></div><div class="mb-sh-hd"><div class="mb-sh-t"><b>新增工作</b><span class="mb-sub">'+esc(_dayRel(off))+' '+esc(dayLabel(off))+'</span></div><button class="btn sm" id="mbClose">關閉</button></div>'+
     '<button class="btn mb-big" id="mbImp">從追蹤總表帶入'+(nCand>0?'<span class="mb-cnt">待帶入 '+nCand+' 件</span>':'<span class="mb-cnt">目前沒有待帶入</span>')+'</button>'+
     '<button class="btn mb-big" id="mbMan">手動新增<span class="mb-cnt">自己填戶別和工作內容</span></button>';
   box.querySelector('#mbClose').onclick=closeModal;
@@ -3143,7 +3507,7 @@ function _mbJobSheet(id){
   var pBad=(it.assignees||[]).some(function(a){return conf.p[it.id+'|'+a.personId];});
   var macBad=(it.machines||[]).some(function(m){return conf.m[it.id+'|'+m.machineId];});
   var cw=_itemCertWarn(it);
-  var h='<div class="mb-sh-hd"><div class="mb-sh-t"><b>'+esc(it.unit||'(未填戶別)')+'</b><span class="mb-sub">'+[esc(slotLabel(it)),dnumLabel(it),(it.seq?'項次 '+esc(String(it.seq)):''),(it.refId?('#'+esc(it.refId)):'手動')].filter(function(x){return x;}).join(' · ')+'</span></div><button class="btn sm" id="mbClose">關閉</button></div>';
+  var h='<div class="t1-grab"></div><div class="mb-sh-hd">'+_t1Tile(it)+'<div class="mb-sh-t"><b>'+esc(it.unit||'(未填戶別)')+'</b><span class="mb-sub">'+[esc(slotLabel(it)),dnumLabel(it),(it.seq?'項次 '+esc(String(it.seq)):''),(it.refId?('#'+esc(it.refId)):'手動')].filter(function(x){return x;}).join(' · ')+'</span></div><button class="btn sm" id="mbClose">關閉</button></div>';
   h+='<div class="mb-tags">'+(it.done?'<span class="mb-tag ok">已完成</span>':'')+(it.crossId?'<span class="mb-tag">跨兩天</span>':'')+
      (it.mgr?'<span class="mb-tag plain">管理人 '+esc(it.mgr)+'</span>':'')+
      (_fbIsPending(it.refId)?'<span class="mb-tag amber">已回報·等 G95 確認</span>':'')+'</div>';
@@ -3151,11 +3515,11 @@ function _mbJobSheet(id){
   if(it.respVendor||it.dedVendor)h+='<div class="mb-lbl">廠商</div><div class="mb-val">'+(it.respVendor?('責任廠商：'+esc(it.respVendor)):'')+(it.respVendor&&it.dedVendor?'　':'')+(it.dedVendor?('<span class="mb-red">扣款：'+esc(it.dedVendor)+'</span>'):'')+'</div>';
   h+='<div class="mb-lbl">人員 <span class="'+(bad?'mb-red':'mb-okt')+'">需求 '+req+' ／ 已派 '+n+(bad?'，還缺 '+(req-n)+' 人':'')+'</span></div>';
   if(n){
-    h+='<table class="mb-tb"><colgroup><col style="width:38%"><col style="width:34%"><col style="width:28%"></colgroup><tbody>';
+    h+='<div class="t1-box"><table class="mb-tb"><colgroup><col style="width:38%"><col style="width:34%"><col style="width:28%"></colgroup><tbody>';
     _byForeman(it.assignees).forEach(function(a){var p=personById(a.personId);if(!p)return;var rk=_pplRisk(p);var cf=conf.p[it.id+'|'+a.personId];
       var info=[];if(a.foreman)info.push('領班');if(p.company)info.push(p.company);if(p.skill)info.push(p.skill);
-      h+='<tr><td>'+(a.foreman?_MBI.star+' ':'')+'<b>'+esc(p.name)+'</b></td><td class="mb-mut">'+esc(info.join(' · ')||'—')+'</td><td class="'+((rk.lv==='over'||cf)?'mb-red':'mb-mut')+'">'+esc([rk.txt,cf?'同時段重複':''].filter(function(s){return s;}).join('、')||'')+'</td></tr>';});
-    h+='</tbody></table>';
+      h+='<tr><td><span class="t1-pc">'+_t1Av(p)+'<span>'+(a.foreman?_MBI.star+' ':'')+'<b>'+esc(p.name)+'</b></span></span></td><td class="mb-mut">'+esc(info.join(' · ')||'—')+'</td><td class="'+((rk.lv==='over'||cf)?'mb-red':'mb-mut')+'">'+esc([rk.txt,cf?'同時段重複':''].filter(function(s){return s;}).join('、')||'')+'</td></tr>';});
+    h+='</tbody></table></div>';
   }else{h+='<div class="mb-val mb-mut">還沒有指派人員</div>';}
   var macs=_mbMacs(it);
   var macH=(it.machines||[]).map(function(x){var mm=machineById(x.machineId);if(!mm)return '';var ov=conf.m[it.id+'|'+x.machineId];return '<span'+(ov?' class="mb-red"':'')+'>'+esc(mm.name)+'×'+esc(String(x.qty))+(ov?'（超派）':'')+'</span>';}).filter(function(x){return x;});
@@ -3181,12 +3545,12 @@ function _mbAssign(id){
   var others=itemsOn(it.day).filter(function(o){return o.id!==it.id;});
   function busyTxt(pid){
     var hit=others.filter(function(o){return (o.assignees||[]).some(function(a){return a.personId===pid;});});
-    if(!hit.length)return {t:'有空',c:''};
+    if(!hit.length)return {t:'有空',c:'free'};
     var clash=hit.filter(function(o){return overlap(o,it);});
     var src=clash.length?clash:hit;
     return {t:src.map(function(o){return slotLabel(o)+'已派 '+(o.unit||'(未填戶別)');}).join('、'),c:clash.length?'bad':''};
   }
-  var h='<div class="mb-sh-hd"><div class="mb-sh-t"><b>指派人員</b><span class="mb-sub">'+esc(it.unit||'(未填戶別)')+' '+esc(slotLabel(it))+' · 需求 <span id="mbReq">'+req+'</span> 人</span></div><button class="btn sm" id="mbBack">返回</button></div>';
+  var h='<div class="t1-grab"></div><div class="mb-sh-hd"><div class="mb-sh-t"><b>指派人員</b><span class="mb-sub">'+esc(it.unit||'(未填戶別)')+' '+esc(slotLabel(it))+' · 需求 <span id="mbReq">'+req+'</span> 人</span></div><button class="btn sm" id="mbBack">返回</button></div>';
   if((DS.groups||[]).length){h+='<div class="mb-lbl">整組勾（領班自動帶）</div><div class="mb-grps" id="mbGrps"></div>';}
   h+='<table class="mb-tb mb-pick"><colgroup><col style="width:36px"><col><col style="width:34%"><col style="width:58px"></colgroup><thead><tr><th></th><th>姓名</th><th>今天狀況</th><th>領班</th></tr></thead><tbody>';
   if(!DS.people.length)h+='<tr><td colspan="4" class="mb-mut">還沒有人員資料，請先到「人員」頁新增</td></tr>';
@@ -3194,7 +3558,7 @@ function _mbAssign(id){
     var a=(it.assignees||[]).filter(function(x){return x.personId===p.id;})[0];var rk=_pplRisk(p);var b=busyTxt(p.id);
     var info=[];if(p.company)info.push(p.company);if(p.skill)info.push(p.skill);if(p.migrant)info.push('移工');
     var stt=[];if(rk.lv==='over')stt.push('<span class="mb-red">'+esc(rk.txt)+'</span>');else if(rk.lv==='soon')stt.push('<span class="mb-amb">'+esc(rk.txt)+'</span>');
-    stt.push('<span class="'+(b.c==='bad'?'mb-red':'mb-mut')+'">'+esc(b.t)+'</span>');
+    stt.push('<span class="'+(b.c==='bad'?'mb-red':(b.c==='free'?'mb-free':'mb-mut'))+'">'+esc(b.t)+'</span>');
     h+='<tr><td><input type="checkbox" class="cp" data-id="'+esc(p.id)+'"'+(a?' checked':'')+' aria-label="'+esc(p.name)+'"></td>'+
        '<td class="mb-nm" data-id="'+esc(p.id)+'"><b>'+esc(p.name)+'</b>'+(info.length?'<div class="mb-mut mb-sm">'+esc(info.join(' · '))+'</div>':'')+'</td>'+
        '<td class="mb-sm">'+stt.join('<br>')+'</td>'+
@@ -3605,8 +3969,10 @@ function delItem(it){DS.items=DS.items.filter(function(x){return x.id!==it.id;})
 function editItem(id){
   var it=DS.items.filter(function(x){return x.id===id;})[0];if(!it)return;var box=document.getElementById('modalBox');
   var vendorOpts='<option value=""></option>'+DS.vendors.map(function(v){return '<option'+(it.respVendor===v?' selected':'')+'>'+esc(v)+'</option>';}).join('');
-  box.innerHTML='<div class="ei-hd"><h3>編輯工作事項 '+dnumLabel(it)+(it.refId?'（#'+esc(it.refId)+'）':'（手動）')+'</h3><span class="dd" id="ddEi"><button type="button" class="dd-t" onclick="_ddTog(this,event)" aria-label="更多動作" title="更多動作"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button><div class="dd-menu"><div class="dd-grp"><div class="dd-gr"><button type="button" class="btn sm danger" id="delI2" style="width:100%">刪除這筆</button></div></div></div></span></div>'+
-   '<div class="flex2">'+
+  var _m1=_isMob();   // 手機：欄位分四張卡（圖 T5），電腦版排法不變
+  var _slotF='<div class="fld" style="grid-column:1/3"><label>時段</label><div class="ei-slot" id="i_slotBtns"><button type="button" data-v="am">上午</button><button type="button" data-v="pm">下午</button><button type="button" data-v="full">全天</button><button type="button" data-v="custom">自訂</button></div><select id="i_slot" style="display:none"><option value="am"'+(it.slot==='am'&&it.slotType!=='custom'?' selected':'')+'>上午</option><option value="pm"'+(it.slot==='pm'&&it.slotType!=='custom'?' selected':'')+'>下午</option><option value="full"'+(it.slot==='full'&&it.slotType!=='custom'?' selected':'')+'>全天</option><option value="custom"'+(it.slotType==='custom'?' selected':'')+'>自訂時間</option></select></div>';
+  box.innerHTML='<div class="ei-hd">'+(_m1?'<button type="button" class="btn sm t1only" id="cancelM2">取消</button>':'')+'<h3>編輯工作事項 '+dnumLabel(it)+(it.refId?'（#'+esc(it.refId)+'）':'（手動）')+'</h3><span class="dd" id="ddEi"><button type="button" class="dd-t" onclick="_ddTog(this,event)" aria-label="更多動作" title="更多動作"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button><div class="dd-menu"><div class="dd-grp"><div class="dd-gr"><button type="button" class="btn sm danger" id="delI2" style="width:100%">刪除這筆</button></div></div></div></span></div>'+
+   (_m1?'<div class="ei-c1">':'')+'<div class="flex2">'+
      '<div class="fld"><label>項次</label><input type="number" id="i_seq" value="'+it.seq+'"></div>'+
      '<div class="fld"><label>戶別 / 地點</label><input id="i_unit" value="'+esc(it.unit)+'"></div>'+
      '<div class="fld" style="grid-column:1/3"><label>工作內容</label><input id="i_content" value="'+esc(it.content)+'"></div>'+
@@ -3614,12 +3980,15 @@ function editItem(id){
      '<div class="fld"><label>扣款廠商（下拉或手動輸入）</label><input id="i_ded" list="dedVendorList" value="'+esc(it.dedVendor||'')+'"><datalist id="dedVendorList">'+DS.vendors.map(function(v){return '<option value="'+esc(v)+'">';}).join('')+'</datalist></div>'+
      '<div class="fld"><label>管理人（下拉或手打）</label><input id="i_mgr" list="mgrList" value="'+esc(it.mgr)+'"><datalist id="mgrList">'+(DS.managers||[]).filter(function(_m){return !_m.off;}).map(function(m){return '<option value="'+esc(m.name)+'">';}).join('')+'</datalist></div>'+
      '<div class="fld"><label>需求人數</label><input type="number" min="0" id="i_req" value="'+it.reqCount+'"></div>'+
-     '<div class="fld" style="grid-column:1/3"><label>時段</label><div class="ei-slot" id="i_slotBtns"><button type="button" data-v="am">上午</button><button type="button" data-v="pm">下午</button><button type="button" data-v="full">全天</button><button type="button" data-v="custom">自訂</button></div><select id="i_slot" style="display:none"><option value="am"'+(it.slot==='am'&&it.slotType!=='custom'?' selected':'')+'>上午</option><option value="pm"'+(it.slot==='pm'&&it.slotType!=='custom'?' selected':'')+'>下午</option><option value="full"'+(it.slot==='full'&&it.slotType!=='custom'?' selected':'')+'>全天</option><option value="custom"'+(it.slotType==='custom'?' selected':'')+'>自訂時間</option></select></div>'+
-   '</div>'+
+     (_m1?'':_slotF)+
+   '</div>'+(_m1?'</div><div class="ei-c2">'+_slotF:'')+
    '<div class="flex2" id="customWrap" style="display:'+(it.slotType==='custom'?'grid':'none')+'"><div class="fld"><label>起</label><input type="time" id="i_start" value="'+esc(it.start)+'"></div><div class="fld"><label>訖</label><input type="time" id="i_end" value="'+esc(it.end)+'"></div></div>'+
    ((DS.groups||[]).length?'<div class="fld"><label>套用小組（點一下＝整組勾選，領班自動帶<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M12 3l2.7 5.8 6.3.7-4.7 4.3 1.3 6.2-5.6-3.2-5.6 3.2 1.3-6.2L2 9.5l6.3-.7z"/></svg>，可再增減）</label><div class="row" id="gApply"></div></div>':'')+
+   (_m1?'</div><div class="ei-c3">':'')+
    '<div class="fld"><label>指派人員（勾選；<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M12 3l2.7 5.8 6.3.7-4.7 4.3 1.3 6.2-5.6-3.2-5.6 3.2 1.3-6.2L2 9.5l6.3-.7z"/></svg>=領班）</label><div id="pickP" class="ei-pick"></div></div>'+
+   (_m1?'</div><div class="ei-c4">':'')+
    '<div class="fld"><label>需求機具（填數量，0=不用）</label><div id="pickM" class="ei-pick"></div></div>'+
+   (_m1?'</div>':'')+
    '<div class="ei-bar"><label class="ei-done"><input type="checkbox" id="i_done"'+(it.done?' checked':'')+'> 完成</label><span class="spacer"></span><button type="button" class="btn" id="cancelM">取消</button><button type="button" class="btn primary" id="saveI">儲存</button></div>';
   var slotSel=box.querySelector('#i_slot');
   var _slotBtns=box.querySelectorAll('#i_slotBtns button');
@@ -3641,6 +4010,7 @@ function editItem(id){
     var _mq=r.querySelector('.mq');r.querySelector('.mqm').onclick=function(){_mq.value=Math.max(0,(+_mq.value||0)-1);};r.querySelector('.mqp').onclick=function(){_mq.value=(+_mq.value||0)+1;};
     pickM.appendChild(r);});
   box.querySelector('#cancelM').onclick=closeModal;
+  var _cm2=box.querySelector('#cancelM2');if(_cm2)_cm2.onclick=closeModal;
   box.querySelector('#delI2').onclick=function(){if(confirm('刪除 '+dnumLabel(it)+' 這筆工作？')){delItem(it);closeModal();}};
   box.querySelector('#saveI').onclick=function(){
     it.done=box.querySelector('#i_done').checked;it.doneAt=it.done?todayISO():'';_syncFeedback(it.refId);
@@ -4041,7 +4411,8 @@ function costModal(){
   box.querySelector('#cShot').onclick=function(){
     var el=document.getElementById('modalBox');
     var hide=el.querySelectorAll('.row:last-child');
-    try{_exportPages([el],'png','點工成本_'+b.from+'_'+b.to,false,function(){});}catch(e){alert('存圖失敗，請改用截圖');}
+    _x1(true);var _cOff=false,_cDone=function(){if(_cOff)return;_cOff=true;_x1(false);};
+    try{_exportPages([el],'png','點工成本_'+b.from+'_'+b.to,false,_cDone);}catch(e){_cDone();alert('存圖失敗，請改用截圖');}
   };
   openModal();
 }
@@ -4064,7 +4435,7 @@ function renderSheetList(host){
   // D0725-08 ⑥⑥⑥⑦：改「週 → 天」兩層（本週預設展開、其他週收合），週列直接給彙總
   function _wkStart(iso){var d=parseISO(iso);var dow=(d.getDay()+6)%7;d.setDate(d.getDate()-dow);return todayISO(d);}
   function _wkEnd(ws){var d=parseISO(ws);d.setDate(d.getDate()+6);return todayISO(d);}
-  function row(day,hist){
+  function row(day,hist,host){
     var its=itemsOn(day);var done=0;its.forEach(function(it){if(it.done)done++;});
     var sn=_sealOf(day);var df=sn?_sealDiff(day):null;
     var r=document.createElement('div');r.className='dayrow tap';
@@ -4090,7 +4461,7 @@ function renderSheetList(host){
       +(sn?('<div style="font-size:10.5px;color:#6b7280;margin-top:3px">封單 '+_sealTime(sn.at)+' · '+esc(_sealWho(sn.by))+(df&&df.n?'<b style="color:#B45309"> · 封單後分配區有 '+df.n+' 處變動</b>':'')+'</div>'):'');
     }
     r.onclick=function(){_sheetDay=day;_sealView='seal';renderSheet();};
-    days.appendChild(r);
+    (host||days).appendChild(r);
   }
   var _all=d.fut.slice().concat(d.past).sort().reverse();
   var _wk={},_wkOrder=[];
@@ -4116,14 +4487,15 @@ function renderSheetList(host){
         +(unseal?'<span class="bchip amber">未封單 '+unseal+' 天</span>':'<span class="bchip seal" style="background:#26476b;border-color:#26476b;color:#fff">全部已封單</span>')
       +'</div>';
     wr.onclick=function(){_shWeekOpen[w]=!open;renderSheet();};
-    days.appendChild(wr);
+    var _wkHost=days;if(_isMob()){_wkHost=document.createElement('div');_wkHost.className='t1-wk';days.appendChild(_wkHost);}   // 手機：一週包成一張卡（圖 T6）
+    _wkHost.appendChild(wr);
     if(open){
       if(_isMob()){
       var _hh=document.createElement('div');_hh.className='shd-hdr';
       _hh.innerHTML='<div class="shd-g"><span>日期</span><span class="shd-n">件數</span><span class="shd-n">出工</span><span class="shd-s" style="font-weight:400;color:inherit">狀態</span><span></span></div>';
-      days.appendChild(_hh);
+      _wkHost.appendChild(_hh);
       }
-      list.forEach(function(day){row(day,day<t);});
+      list.forEach(function(day){row(day,day<t,_wkHost);});
     }
   });
   if(!_all.length){var e=document.createElement('div');e.className='brow muted';e.textContent='（尚無任何派工，去分配區排工作）';days.appendChild(e);}
@@ -4387,14 +4759,15 @@ function renderSheetOne(host,day){
 /* ── D0704-04 H：分頁匯出引擎——依人員(分組)=一組一頁;表格=每15筆一頁;每頁右上時間註記 ── */
 function _stampTxt(){var n=new Date();return todayISO()+' '+String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0');}
 function _exportPages(els,kind,fname,land,done){
-  var stamp=_stampTxt();done=done||function(){};
+  var stamp=_stampTxt();var _d0=done||function(){};var _dOnce=false;done=function(){if(_dOnce)return;_dOnce=true;_d0();};
   if(kind==='pdf'){
     var jsPDF=window.jspdf.jsPDF;var pdf=new jsPDF(land?'l':'p','mm','a4');
     var pw=land?277:190,ph=land?180:267;
     var i=0;
     (function next(){
-      if(i>=els.length){pdf.save(fname+'.pdf');done();return;}
-      html2canvas(els[i],{scale:2,backgroundColor:'#ffffff'}).then(function(c){
+      if(i>=els.length){try{pdf.save(fname+'.pdf');}finally{done();}return;}
+      var _pr;try{_pr=html2canvas(els[i],{scale:2,backgroundColor:'#ffffff'});}catch(e){done();throw e;}
+      _pr.then(function(c){
         try{
         var _du=c.toDataURL('image/jpeg',0.92);
         if(i>0)pdf.addPage();
@@ -4411,7 +4784,8 @@ function _exportPages(els,kind,fname,land,done){
     (function next2(){
       if(j>=els.length){done();return;}
       var idx=j;
-      html2canvas(els[j],{scale:2,backgroundColor:'#ffffff'}).then(function(c){
+      var _pr2;try{_pr2=html2canvas(els[j],{scale:2,backgroundColor:'#ffffff'});}catch(e){done();throw e;}
+      _pr2.then(function(c){
         try{
         var ctx=c.getContext('2d');ctx.fillStyle='#64748b';ctx.font='24px sans-serif';ctx.textAlign='right';
         ctx.fillText(stamp+'  p'+(idx+1)+'/'+els.length,c.width-16,32);
@@ -4490,6 +4864,7 @@ function shDoneList(day){
 }
 function sheetExport(day,kind){
   var el=document.getElementById('sheetPaper');if(!el)return;
+  _x1(true);
   var hide=document.querySelectorAll('.sheet-actions, .bottomnav, .appbar, .note, #bkBanner');var arr=[];
   hide.forEach(function(e){arr.push([e,e.style.display]);e.style.display='none';});
   el.classList.add('sh-export');   // D0725-02 ㉛：匯出/截圖一律用表格版面（手機卡片版暫時隱藏）
@@ -4506,10 +4881,10 @@ function sheetExport(day,kind){
       if(tbl){var dataRows=tbl.querySelectorAll('tbody tr:not(.bhdr)');if(dataRows.length>15)pages=_shChunkTable(el,tbl,15,temps);}
     }
   }catch(e){pages=[];}
-  var restore=function(){arr.forEach(function(p){p[0].style.display=p[1]||'';});temps.forEach(function(t){try{t.remove();}catch(e){}});if(!useScale&&elHadScale)el.classList.add('sheetScaled');el.classList.remove('sh-export');};
+  var _rsd=false;var restore=function(){if(_rsd)return;_rsd=true;_x1(false);arr.forEach(function(p){p[0].style.display=p[1]||'';});temps.forEach(function(t){try{t.remove();}catch(e){}});if(!useScale&&elHadScale)el.classList.add('sheetScaled');el.classList.remove('sh-export');};
   setTimeout(function(){
     if(!pages.length)pages=[el];
-    _exportPages(pages,kind==='png'?'png':'pdf','派工單_'+day,true,restore);
+    try{_exportPages(pages,kind==='png'?'png':'pdf','派工單_'+day,true,restore);}catch(e){restore();throw e;}
   },30);
 }
 function backupNow(){
@@ -4597,8 +4972,8 @@ function _dispHealthCheck(){
 }
 
 /* export */
-function withClean(cb){var _mbx=_isMob()&&(DS.viewMode||'work')!=='person';if(_mbx){window._mbExport=true;try{renderBoard();}catch(e){}}   // D1214-01 手機匯出前先換回完整工作卡
-  var hide=document.querySelectorAll('#ctrlRows, .staging, .bottomnav, .appbar, .note, [data-imp], [data-man], .editI, .crossI, .delI, .rmA, .people-strip, .srcbadge');var arr=[];hide.forEach(function(e){arr.push([e,e.style.display]);e.style.display='none';});setTimeout(function(){var _fin=false;var _done=function(){if(_fin)return;_fin=true;arr.forEach(function(p){p[0].style.display=p[1]||'';});if(_mbx){window._mbExport=false;try{renderBoard();}catch(e){}}};try{cb(_done);}catch(e){_done();throw e;}},30);}
+function withClean(cb){_x1(true);var _mbx=_isMob()&&(DS.viewMode||'work')!=='person';if(_mbx){window._mbExport=true;try{renderBoard();}catch(e){}}   // D1214-01 手機匯出前先換回完整工作卡
+  var hide=document.querySelectorAll('#ctrlRows, .staging, .bottomnav, .appbar, .note, [data-imp], [data-man], .editI, .crossI, .delI, .rmA, .people-strip, .srcbadge, .t1-noexp');var arr=[];hide.forEach(function(e){arr.push([e,e.style.display]);e.style.display='none';});setTimeout(function(){var _fin=false;var _done=function(){if(_fin)return;_fin=true;_x1(false);arr.forEach(function(p){p[0].style.display=p[1]||'';});if(_mbx){window._mbExport=false;try{renderBoard();}catch(e){}}};try{cb(_done);}catch(e){_done();throw e;}},30);}
 function capTarget(scope){if(scope==='all')return document.getElementById('capArea');var el=document.getElementById('day_'+scope);return el||document.getElementById('capArea');}
 function scopeName(scope){return scope==='all'?'全選':dayOf(+scope);}
 function _boardPages(scope,temps){
@@ -4693,6 +5068,8 @@ function boot(){
     }
   },6000);
   document.querySelectorAll('.navitem').forEach(function(t){t.onclick=function(){switchTab(t.dataset.tab);};});
+  (function(){var na=document.getElementById('navAdd');if(!na)return;na.onclick=function(){_t1NavAdd();};na.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();_t1NavAdd();}};})();
+  try{if(_isMob()){var _tc=document.querySelector('meta[name="theme-color"]');if(_tc)_tc.setAttribute('content','#EEEAE4');}}catch(e){}
   document.getElementById('addMachine').onclick=function(){editMachine('');};
 document.getElementById('cleanNote').onclick=machNoteCleanUI;
 (function(){var q=document.getElementById('machQ'),h=document.getElementById('machHint');if(!q||!h)return;q.onclick=function(){var on=!h.classList.contains('on');h.classList.toggle('on',on);q.setAttribute('aria-expanded',on?'true':'false');};})();
@@ -4712,7 +5089,7 @@ document.getElementById('cleanNote').onclick=machNoteCleanUI;
   (function(){var _h=document.getElementById('stgHide');if(_h)_h.onclick=_mbCloseStaging;
     try{var _bb=document.getElementById('bkBanner');if(_bb&&window.MutationObserver)new MutationObserver(_mbBkDot).observe(_bb,{attributes:true,attributeFilter:['style']});}catch(e){}
     _mbBkDot();
-    var _lastMob=_isMob();window.addEventListener('resize',function(){var m=_isMob();if(m!==_lastMob){_lastMob=m;try{renderBoard();}catch(e){}try{var _vis=function(n){var e=document.getElementById('pane-'+n);return e&&e.style.display!=='none';};if(_vis('people')&&!_pplEdit)renderPeople();if(_vis('machine'))renderMachine();if(_vis('sheet'))renderSheet();var _mbx2=document.getElementById('modalBox');if(!m&&_mbx2&&_mbx2.querySelector('.mb-sh-hd'))closeModal();}catch(e){}}});   // 手機／電腦寬度切換時重畫一次
+    var _lastMob=_isMob();window.addEventListener('resize',function(){var m=_isMob();if(m!==_lastMob){_lastMob=m;try{renderBoard();}catch(e){}try{var _pb0=document.getElementById('pane-board');var _at0=document.getElementById('appTitle');if(_at0&&_pb0&&_pb0.style.display!=='none')_at0.textContent=m?'點工派遣':'點工派遣（分配區）';var _tc0=document.querySelector('meta[name="theme-color"]');if(_tc0)_tc0.setAttribute('content',m?'#EEEAE4':'#3D6EA5');}catch(e){}try{var _vis=function(n){var e=document.getElementById('pane-'+n);return e&&e.style.display!=='none';};if(_vis('people')&&!_pplEdit)renderPeople();if(_vis('machine'))renderMachine();if(_vis('sheet'))renderSheet();var _mbx2=document.getElementById('modalBox');if(!m&&_mbx2&&_mbx2.querySelector('.mb-sh-hd'))closeModal();}catch(e){}}});   // 手機／電腦寬度切換時重畫一次
   })();
   document.getElementById('exportPdf').onclick=doPdf;
   document.getElementById('capBtn').onclick=doCapture;
@@ -4740,4 +5117,4 @@ try{document.addEventListener('gesturestart',function(e){e.preventDefault();},{p
 </body>
 </html>
 
-<!-- v1214-01 preview -->
+<!-- v1215-01 preview -->
